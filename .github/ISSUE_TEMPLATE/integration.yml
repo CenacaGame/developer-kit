@@ -1,0 +1,27 @@
+name: Integration help
+description: Report a reproducible problem with the SDK, examples, CLI or guides.
+title: "[Integration] "
+body:
+  - type: markdown
+    attributes:
+      value: "Only post synthetic data. For security, account or payment issues, contact support@cenaca.com privately."
+  - type: input
+    id: environment
+    attributes:
+      label: Kit version, Node.js version and OS
+      placeholder: "v1.0.0, Node 24, Linux"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal steps or guide section
+      description: Omit credentials, customer information, real transactions and private links.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

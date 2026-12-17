@@ -1,0 +1,19 @@
+{
+  "game_name": "Tower Garden",
+  "description": "Build towers and defend the garden through twelve waves.",
+  "game_type": "online",
+  "prefix": "towergarden",
+  "domain_mode": "new",
+  "server_ip": "YOUR_PUBLIC_IP",
+  "categories": [
+    "塔防"
+  ],
+  "logo_file": "logo.png",
+  "cover_file": "main-cover.webp",
+  "promotional_files": [
+    "garden.webp"
+  ],
+  "original_price": "0",
+  "price": "0",
+  "integration_confirmed": false
+}

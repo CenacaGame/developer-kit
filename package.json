@@ -1,0 +1,14 @@
+{
+  "name": "cenaca-game-developer-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cenaca Game integration examples and publishing tools",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
