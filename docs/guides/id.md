@@ -17,7 +17,7 @@ Mengambil permainan yang ditransfer? Baca transfer kepemilikan terlebih dahulu d
 
 Pencipta mempublikasikan situs web game di bawah domain mereka sendiri *.play.cenaca.com. Pemain masuk melalui Cenaca dan membayar melalui Cenaca checkout. Host semua download opsional di situs web permainan. Publikasi yang sukses membuat permainan segera terlihat di katalog. Administrator dapat memeriksa dan menghapusnya nanti.
 
-Jika diizinkan hukum dan semua izin yang diperlukan telah diperoleh, dua pemain yang bertanding dapat masing-masing mempertaruhkan 100 USD pada kemenangan sendiri dalam pertandingan itu. Pemenang dapat menerima kedua kontribusi dikurangi biaya yang diumumkan, sedangkan pihak yang kalah kehilangan 100 USD miliknya. Beberapa peserta atau tim dapat menyepakati pembagian berdasarkan peringkat. Pembayaran pemain dengan uang sungguhan wajib melalui Cenaca Checkout resmi.
+Semua kreator dapat menerbitkan game perjudian di wilayah yang mengizinkannya secara hukum setelah memperoleh izin yang diperlukan. Umumkan odds, probabilitas, syarat menang, biaya dan aturan pembayaran sebelum pemain bertaruh. Semua pembayaran pemain wajib melalui Cenaca Checkout.
 
 Untuk Sites Hosting mengikuti situs-dns. Direct IP hosting · Ketika memulai dari ide, membangun permainan yang dapat dimainkan, menguji kontrolnya dan menangkap screenshot nyata. Mengimplementasikan permainan dan backend pada server yang diizinkan oleh pembuat untuk mengelola. Minta akses hosting atau metode implementasi sebelum mendaftarkan domain jika diperlukan. Cenaca menyediakan domain, login, checkout dan daftar. Periksa HTTPS pada nama host yang diselesaikan dan uji rancangan login dan checkout sebelum meminta konfirmasi publikasi.
 
@@ -30,34 +30,50 @@ Kode bahasa tersedia di /developer/manifest.json. Di MCP gunakan parameter langu
 ```
 {"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"get_integration_guide","arguments":{"language":"en","section":"start"}}}
 
-start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → competitive-predictions → recovery
+start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → gambling-and-withdrawals → recovery
 ```
 
 Saat game dialihkan, domain dan pengaturan DNS juga beralih ke CID penerima. Pilih Hapus domain di Domain dan DNS. Periksa nama lengkap dan game terkait. Menghapus domain akan menarik game terkait dari katalog dan menghapus drafnya. Izin publikasi agen tidak mencakup penghapusan domain. Setiap domain game hanya dapat didaftarkan satu kali. Setelah dihapus, domain tersebut tidak dapat didaftarkan lagi oleh siapa pun.
 
 ## Konten permainan dan persyaratan usia
 
-Cenaca tidak mewajibkan kreator dengan hak istimewa untuk memperoleh atau membuktikan kualifikasi operasional di wilayah terkait sebelum menerbitkan game. Pengecualian ini hanya berlaku untuk persyaratan penerbitan di Cenaca. Kreator tetap wajib memperoleh izin yang disyaratkan hukum setempat untuk menerbitkan, mempromosikan, atau mengoperasikan game.
+Semua kreator dapat menerbitkan game perjudian tanpa hak istimewa. Cenaca dan kreator hanya boleh menawarkan atau mempromosikannya di wilayah yang mengizinkan kegiatan tersebut secara hukum dan setelah memperoleh semua izin yang diperlukan. Kedua pihak wajib mematuhi hukum di tempat mereka beroperasi dan di lokasi pemain.
 
-Di wilayah tempat hukum yang berlaku mengizinkannya dan operator terkait memiliki izin yang diperlukan, operator game (kreator) boleh menerbitkan kontrak sebelum pertandingan dimulai yang diselesaikan berdasarkan hasil satu pertandingan kompetitif tersebut, termasuk kontrak peristiwa, kontrak penyerahan, dan opsi. Hanya peserta yang benar-benar bertanding, secara perorangan atau beregu, yang boleh membuat dan memperdagangkannya secara sukarela. Setiap peserta dapat menyertakan dana, token, atau barang yang dapat ditukarkan sesuai perjanjian dan hanya boleh memegang hak yang pembayarannya bergantung pada tercapainya syarat oleh peserta itu sendiri atau timnya. Kontrak berakhir dan perdagangan langsung berhenti saat pertandingan berakhir. Setelah hasil resmi diverifikasi, operator boleh memotong biaya layanan sebesar jumlah atau persentase yang diumumkan sebelumnya dan menghitung bagian setiap peserta yang berhak dari jumlah tersisa sesuai aturan pembagian yang disepakati. Peserta yang tidak memenuhi syarat pembayaran menanggung kerugian atas kontribusinya sesuai perjanjian. Sebelum menerima kontribusi, operator wajib mengumumkan syarat kemenangan, pembagian, biaya, serta penanganan peringkat yang sama, hasil seri, pembatalan, dan hasil yang dinyatakan tidak sah. Dilarang memanipulasi pertandingan, memalsukan hasil, atau mengubah ketentuan penyelesaian setelahnya. Perdagangan oleh penonton, taruhan lintas pertandingan, dan pasar taruhan mandiri dilarang. Dilarang menerbitkan mekanisme dengan perolehan atau kehilangan aset yang sepenuhnya acak dan tidak dipengaruhi tindakan, strategi, atau keterampilan peserta.
+Sebelum pemain bertaruh, jelaskan secara terbuka aturan lengkap, jenis taruhan, batas minimum dan maksimum, rasio pembayaran (odds) setiap taruhan, probabilitas setiap hasil dan peluang menang beserta cara menghitungnya, syarat menang, kalah dan seri, perhitungan serta pembagian hadiah, persentase pengembalian teoretis kepada pemain (RTP) jika berlaku, semua biaya, cara penyelesaian taruhan dan ketentuan penarikan. Jelaskan penanganan gangguan, kesalahan, pembatalan dan sengketa. Pemain harus dapat membaca aturan kapan saja selama bermain.
 
-Siapkan seluruh dana hadiah sebelum menerima peserta. Setelah hasil diverifikasi, hadiah dapat dikreditkan ke saldo dalam game sesuai aturan yang diumumkan. Transfer otomatis saat pertandingan berakhir tidak diwajibkan. Masa pengamatan 72 jam untuk pesanan biasa tidak memengaruhi tenggat penarikan.
+Jika probabilitas berubah sesuai tindakan pemain, data waktu nyata atau faktor lain, jelaskan faktor yang memengaruhinya dan cara menghitungnya. Tandai perkiraan dengan jelas dan jangan pernah menyajikannya sebagai probabilitas pasti.
 
-Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+Game wajib berjalan sesuai aturan yang diumumkan. Dilarang memberikan informasi palsu tentang odds, probabilitas atau RTP, memanipulasi hasil atau angka acak, maupun diam-diam mengubah peluang menang berdasarkan identitas, saldo, riwayat menang atau kalah, atau jumlah setoran pemain. Jangan mengubah odds, syarat menang atau aturan penyelesaian taruhan yang telah diterima. Dilarang menggunakan pemain fiktif, memalsukan catatan kemenangan atau transaksi, menyembunyikan ketentuan yang memengaruhi pembayaran, maupun menjanjikan keuntungan pasti, jaminan modal atau imbal hasil tanpa risiko.
+
+Peringatkan pemain dengan jelas bahwa seluruh uang taruhan bisa hilang. Dilarang menyediakan layanan perjudian bagi siapa pun yang berusia di bawah 25 tahun atau belum memenuhi batas usia setempat yang lebih tinggi. Jangan mendorong pemain untuk meminjam uang demi bertaruh, terus bertaruh untuk menutup kerugian atau membelanjakan uang secara berlebihan.
+
+Untuk setiap taruhan, simpan versi aturan yang berlaku, odds, informasi probabilitas yang ditampilkan, jumlah yang disetujui pemain, sumber hasil dan dasar perhitungan pembayaran. Tinjau kasus koneksi terputus, hasil seri, pembatalan atau sengketa hasil sesuai aturan yang diumumkan sebelum taruhan. Dilarang mengenakan biaya tambahan secara surut.
+
+Siapkan dana hadiah yang cukup sebelum menerima taruhan atau pendaftaran. Setelah hasil diverifikasi, hadiah dapat dikreditkan ke saldo dalam game sesuai aturan yang diumumkan. Transfer otomatis kepada pemain saat permainan berakhir tidak diwajibkan. Masa pemantauan 72 jam untuk pesanan standar tidak memperpanjang batas waktu penarikan.
 
 Pembayaran pemain dengan uang sungguhan wajib melalui Cenaca Checkout resmi. Operator game (kreator) dilarang menagih secara pribadi, meminta transfer langsung ke dompet, memakai saluran pembayaran pihak ketiga, atau menghindari layanan resmi dengan cara lain.
 
-Jika pemeriksaan atau laporan mengonfirmasi adanya transaksi atau mekanisme yang dilarang aturan ini, Cenaca segera menarik game tersebut, mengambil kembali domain game di platform, dan menghapus rekam DNS terkait.
+Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+
+Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
+
+Jika pelanggaran terbukti, sesuai tingkat pelanggaran dan hukum yang berlaku, Cenaca dapat membatasi promosi, menangguhkan penerimaan pembayaran atau penyelesaian transaksi, memotong pendapatan dari pesanan terkait dan mengganti kerugian pemain sesuai ketentuan, menarik game dari platform, mengambil kembali domain yang diberikan platform dan menghapus rekaman DNS, atau membatasi maupun mencabut hak penerbitan. Cenaca akan bekerja sama dengan pihak berwenang dalam penyelidikan sesuai hukum.
+
+Untuk game selain perjudian, kreator dengan hak istimewa tidak perlu menyerahkan bukti kualifikasi operasional setempat kepada Cenaca sebelum penerbitan. Aturan perjudian berlaku sama bagi semua kreator. Status maupun persetujuan dari platform tidak menggantikan izin yang diwajibkan oleh hukum.
 
 Label permainan dewasa “Hanya Orang Dewasa” pada daftar. Sebelum menampilkan konten dewasa di situs web game sendiri dari pembuatnya, jelas menyatakan bahwa permainan mengandung konten dewasa dan mengharuskan pemain untuk memasukkan usia mereka. Memblokir akses untuk usia yang hilang atau tidak sah, usia di bawah 25 tahun, atau usia di bawah minimum lokal yang lebih tinggi. Permainan yang hilang pemberitahuan atau entri usia akan dihapus. Eksploitasi seksual anak di bawah umur, gambar intim tanpa persetujuan dan konten ilegal lainnya dilarang.
 
-Sebelum pengajuan atau pembaruan oleh manusia maupun AI, periksa peserta sebenarnya, syarat kepemilikan dan pembayaran, sumber hasil, izin wilayah, dan alur pembayaran. Umumkan sumber verifikasi dan jaringan yang didukung sebelumnya. Hentikan pengajuan jika ada mekanisme terlarang atau penagihan di luar layanan resmi. Untuk game dewasa, uji usia kosong, tidak valid, 24 tahun, dan usia yang memenuhi syarat. Pastikan konten dewasa hanya dimuat setelah pengguna diizinkan masuk.
+Sebelum mengirim game atau pembaruan secara manual maupun melalui AI, periksa izin, batasan wilayah dan usia serta alur Cenaca Checkout. Untuk game perjudian, cocokkan tiap informasi yang ditampilkan sebelum taruhan, termasuk odds, probabilitas dan syarat menang, dengan cara kerja game. Hentikan pengiriman jika ada yang kurang atau tidak sesuai. Untuk game dewasa, uji kolom usia yang kosong, usia yang tidak valid, usia 24 tahun dan usia yang memenuhi syarat. Pastikan konten dewasa tidak dimuat sebelum pemain lolos pemeriksaan.
 
 Jika saldo positif setelah denda kurang dari biaya jaringan, semuanya didonasikan ke alamat biaya jaringan. Biaya layanan dan penerimaan kreator nol. Jika sama, penyelesaian normal.
 
 ## diterbitkan dengan sebuah AI Agen
 
-Cenaca tidak mewajibkan kreator dengan hak istimewa untuk memperoleh atau membuktikan kualifikasi operasional di wilayah terkait sebelum menerbitkan game. Pengecualian ini hanya berlaku untuk persyaratan penerbitan di Cenaca. Kreator tetap wajib memperoleh izin yang disyaratkan hukum setempat untuk menerbitkan, mempromosikan, atau mengoperasikan game.
+Semua kreator dapat menerbitkan game perjudian di wilayah yang mengizinkannya secara hukum setelah memperoleh izin yang diperlukan. Umumkan odds, probabilitas, syarat menang, biaya dan aturan pembayaran sebelum pemain bertaruh. Semua pembayaran pemain wajib melalui Cenaca Checkout.
+
+Untuk game selain perjudian, kreator dengan hak istimewa tidak perlu menyerahkan bukti kualifikasi operasional setempat kepada Cenaca sebelum penerbitan. Aturan perjudian berlaku sama bagi semua kreator. Status maupun persetujuan dari platform tidak menggantikan izin yang diwajibkan oleh hukum.
+
+Sebelum mengirim game atau pembaruan secara manual maupun melalui AI, periksa izin, batasan wilayah dan usia serta alur Cenaca Checkout. Untuk game perjudian, cocokkan tiap informasi yang ditampilkan sebelum taruhan, termasuk odds, probabilitas dan syarat menang, dengan cara kerja game. Hentikan pengiriman jika ada yang kurang atau tidak sesuai. Untuk game dewasa, uji kolom usia yang kosong, usia yang tidak valid, usia 24 tahun dan usia yang memenuhi syarat. Pastikan konten dewasa tidak dimuat sebelum pemain lolos pemeriksaan.
 
 Untuk Sites Hosting mengikuti situs-dns. Direct IP hosting · Sambungkan ke MCP endpoint di bawah ini. Memulai, kirim pemberitahuan yang dimulakan, kemudian meminta alat/list. Menggunakan alat/call dengan nama alat dan argumen yang tepat. Mulai dengan tidak ada kredensial. Panggil begin_creator_authorization dengan game_name, prefix, domain_mode dan server_ip. Gunakan yang sudah ada untuk domain yang sudah dimiliki. Untuk edisi termasuk game_id asli.
 
@@ -264,6 +280,8 @@ Tanda tangan masuk hanya memverifikasi identitas. Setiap kali membeli, periksa g
 
 Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
 
+Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
+
 Verifikasi CID penerima lalu gunakan alamat setoran tetap terkini di jaringan pilihan. Periksa jumlah bersih setelah biaya Relay. Salah kirim tidak melunasi kewajiban. Kreator menanggung kerugian dan biaya pemulihan.
 
 Periksa kembali CID sebelum membayar. Untuk setiap jaringan, tokens mencantumkan token yang dapat dikirim dan settlementToken menunjukkan token yang dikreditkan setelah biaya. Alamat lama mempertahankan token semula. Jika alamat atau token berubah, periksa ulang. Rekonsiliasi transfer sebelumnya sebelum mencoba lagi.
@@ -297,6 +315,23 @@ node gateway.mjs
 node example.mjs
 ```
 
+```
+POST /developer/v1/orders/batch
+Authorization: Bearer GAME_SERVER_KEY
+Content-Type: application/json
+
+{"ids":["ord_0123456789abcdef0123456789abcdef01234567"]}
+
+// Backend only. Use 1–100 distinct IDs per request. The SDK accepts 1–1000
+// and sends sequential batches. Invalid IDs reject the entire call.
+const {orders, missing} = await api.getOrders(ids);
+// Each order has the same fields as GET /developer/v1/orders/{id}.
+for (const receipt of orders) reconcile(purchasesById.get(receipt.id), receipt);
+// Unknown IDs and IDs from other games both appear in missing.
+// Check missing IDs manually. Never grant items or charge again based on absence.
+// For a retired game, look up receipts individually with api.getOrder(id).
+```
+
 Periksa tanda terima di server secara berkala. Cocokkan id, game, buyer_cid, order_ref, item, amount_micros, currency, purpose dengan catatan pembelian yang tersimpan. Untuk 1.50 USD, nilai yang diharapkan adalah amount_micros="1500000". Berikan item nyata hanya jika status=paid, purpose=item, test_mode=false. Gunakan ID tanda terima unik dan simpan inventaris serta pemenuhan dalam satu transaksi. Untuk pending/processing, terus periksa di latar belakang meski peramban ditutup. Untuk expired/cancelled, jangan kirim item. Jangan pernah percaya URL pengembalian. Kirim item segera setelah pembayaran dikonfirmasi, tanpa menunggu pencairan kreator.
 
 Untuk publikasi manual, pilih domain siap, buka kunci Server dalam formulir daftar, generasikan kunci dan instal di backend Anda. Ini menciptakan draft pribadi; membuka kembali domain menggunakan ID game yang sama. Untuk publikasi agen, gunakan issue_game_server_key setelah memilih domain. Periksa checkout dari draft session pemilik. Contoh-contoh yang disertakan GET /player, POST /shop/checkout dengan {"sku": "map-pack"} dan POST /shop/status Di belakang gateway. Kirim permintaan dari halaman permainan. Gunakan checkout_url yang dikembalikan di browser dan buka kembali permainan untuk menyesuaikan. Uji coba yang dibayar harus meninggalkan owns_map_pack false.
@@ -314,6 +349,8 @@ Jika saldo positif setelah denda kurang dari biaya jaringan, semuanya didonasika
 ## Integrasi penarikan dan pengaduan keterlambatan
 
 Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+
+Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
 
 Ajukan keberatan lewat riwayat pengeluaran dalam 72 jam setelah pembayaran dikonfirmasi, termasuk untuk penyelesaian instan. Pembekuan menjeda penyelesaian biasa tanpa memperpanjang batas waktu keberatan. Setelah itu, hubungi dukungan dengan nomor pesanan. Hak hukum Anda tetap berlaku.
 
@@ -399,15 +436,27 @@ Dengan data terisolasi, uji bukti isi saldo ganda, klik penarikan berulang, mula
 
 Jika terkait beberapa isi saldo, cantumkan semua nomor pesanan dan ajukan keberatan pada setiap pesanan yang pencairannya perlu ditahan. Jika tidak dapat masuk, pesanan tidak ditemukan, atau ada bukti baru setelah putusan, segera hubungi Pusat bantuan. Kirim CID, game dan bukti secara pribadi. Laporan dapat dibuat tanpa hash. Jangan publikasikan kunci, frasa pemulihan, kode atau data pribadi yang belum disamarkan.
 
-## Hadiah kompetisi dan penarikan pemain
+## Game perjudian, hadiah dan penarikan dana pemain
 
-Di wilayah tempat hukum yang berlaku mengizinkannya dan operator terkait memiliki izin yang diperlukan, operator game (kreator) boleh menerbitkan kontrak sebelum pertandingan dimulai yang diselesaikan berdasarkan hasil satu pertandingan kompetitif tersebut, termasuk kontrak peristiwa, kontrak penyerahan, dan opsi. Hanya peserta yang benar-benar bertanding, secara perorangan atau beregu, yang boleh membuat dan memperdagangkannya secara sukarela. Setiap peserta dapat menyertakan dana, token, atau barang yang dapat ditukarkan sesuai perjanjian dan hanya boleh memegang hak yang pembayarannya bergantung pada tercapainya syarat oleh peserta itu sendiri atau timnya. Kontrak berakhir dan perdagangan langsung berhenti saat pertandingan berakhir. Setelah hasil resmi diverifikasi, operator boleh memotong biaya layanan sebesar jumlah atau persentase yang diumumkan sebelumnya dan menghitung bagian setiap peserta yang berhak dari jumlah tersisa sesuai aturan pembagian yang disepakati. Peserta yang tidak memenuhi syarat pembayaran menanggung kerugian atas kontribusinya sesuai perjanjian. Sebelum menerima kontribusi, operator wajib mengumumkan syarat kemenangan, pembagian, biaya, serta penanganan peringkat yang sama, hasil seri, pembatalan, dan hasil yang dinyatakan tidak sah. Dilarang memanipulasi pertandingan, memalsukan hasil, atau mengubah ketentuan penyelesaian setelahnya. Perdagangan oleh penonton, taruhan lintas pertandingan, dan pasar taruhan mandiri dilarang. Dilarang menerbitkan mekanisme dengan perolehan atau kehilangan aset yang sepenuhnya acak dan tidak dipengaruhi tindakan, strategi, atau keterampilan peserta.
+Semua kreator dapat menerbitkan game perjudian tanpa hak istimewa. Cenaca dan kreator hanya boleh menawarkan atau mempromosikannya di wilayah yang mengizinkan kegiatan tersebut secara hukum dan setelah memperoleh semua izin yang diperlukan. Kedua pihak wajib mematuhi hukum di tempat mereka beroperasi dan di lokasi pemain.
+
+Sebelum pemain bertaruh, jelaskan secara terbuka aturan lengkap, jenis taruhan, batas minimum dan maksimum, rasio pembayaran (odds) setiap taruhan, probabilitas setiap hasil dan peluang menang beserta cara menghitungnya, syarat menang, kalah dan seri, perhitungan serta pembagian hadiah, persentase pengembalian teoretis kepada pemain (RTP) jika berlaku, semua biaya, cara penyelesaian taruhan dan ketentuan penarikan. Jelaskan penanganan gangguan, kesalahan, pembatalan dan sengketa. Pemain harus dapat membaca aturan kapan saja selama bermain.
+
+Jika probabilitas berubah sesuai tindakan pemain, data waktu nyata atau faktor lain, jelaskan faktor yang memengaruhinya dan cara menghitungnya. Tandai perkiraan dengan jelas dan jangan pernah menyajikannya sebagai probabilitas pasti.
+
+Game wajib berjalan sesuai aturan yang diumumkan. Dilarang memberikan informasi palsu tentang odds, probabilitas atau RTP, memanipulasi hasil atau angka acak, maupun diam-diam mengubah peluang menang berdasarkan identitas, saldo, riwayat menang atau kalah, atau jumlah setoran pemain. Jangan mengubah odds, syarat menang atau aturan penyelesaian taruhan yang telah diterima. Dilarang menggunakan pemain fiktif, memalsukan catatan kemenangan atau transaksi, menyembunyikan ketentuan yang memengaruhi pembayaran, maupun menjanjikan keuntungan pasti, jaminan modal atau imbal hasil tanpa risiko.
+
+Peringatkan pemain dengan jelas bahwa seluruh uang taruhan bisa hilang. Dilarang menyediakan layanan perjudian bagi siapa pun yang berusia di bawah 25 tahun atau belum memenuhi batas usia setempat yang lebih tinggi. Jangan mendorong pemain untuk meminjam uang demi bertaruh, terus bertaruh untuk menutup kerugian atau membelanjakan uang secara berlebihan.
+
+Untuk setiap taruhan, simpan versi aturan yang berlaku, odds, informasi probabilitas yang ditampilkan, jumlah yang disetujui pemain, sumber hasil dan dasar perhitungan pembayaran. Tinjau kasus koneksi terputus, hasil seri, pembatalan atau sengketa hasil sesuai aturan yang diumumkan sebelum taruhan. Dilarang mengenakan biaya tambahan secara surut.
 
 Pembayaran pemain dengan uang sungguhan wajib melalui Cenaca Checkout resmi. Operator game (kreator) dilarang menagih secara pribadi, meminta transfer langsung ke dompet, memakai saluran pembayaran pihak ketiga, atau menghindari layanan resmi dengan cara lain.
 
-Siapkan seluruh dana hadiah sebelum menerima peserta. Setelah hasil diverifikasi, hadiah dapat dikreditkan ke saldo dalam game sesuai aturan yang diumumkan. Transfer otomatis saat pertandingan berakhir tidak diwajibkan. Masa pengamatan 72 jam untuk pesanan biasa tidak memengaruhi tenggat penarikan.
+Siapkan dana hadiah yang cukup sebelum menerima taruhan atau pendaftaran. Setelah hasil diverifikasi, hadiah dapat dikreditkan ke saldo dalam game sesuai aturan yang diumumkan. Transfer otomatis kepada pemain saat permainan berakhir tidak diwajibkan. Masa pemantauan 72 jam untuk pesanan standar tidak memperpanjang batas waktu penarikan.
 
 Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+
+Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
 
 Verifikasi CID penerima lalu gunakan alamat setoran tetap terkini di jaringan pilihan. Periksa jumlah bersih setelah biaya Relay. Salah kirim tidak melunasi kewajiban. Kreator menanggung kerugian dan biaya pemulihan.
 

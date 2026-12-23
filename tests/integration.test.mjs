@@ -93,12 +93,32 @@ test("publisher handles errors carried inside HTTP 200 responses", async t => {
   await assert.rejects(publisher.status(), { status: 409, message: "Refresh context" });
 });
 
+test("the documented batch lookup preserves missing IDs and rejects receipts for another game", async t => {
+  const ids = ["ord_" + "1".repeat(40), "ord_" + "2".repeat(40)];
+  const order = { id: ids[1], game: "garden" };
+  t.mock.method(globalThis, "fetch", async (url, init) => {
+    assert.equal(url, platform + "/developer/v1/orders/batch");
+    assert.deepEqual(JSON.parse(init.body), { ids });
+    return Response.json({ orders: [order], missing: [ids[0]] });
+  });
+  assert.deepEqual(await sdk.getOrders(ids), { orders: [order], missing: [ids[0]] });
+  order.game = "other";
+  await assert.rejects(sdk.getOrders(ids), /Invalid Cenaca order batch/);
+});
+
 test("the guide set follows the manifest and llms.txt is the English guide", () => {
   const read = name => readFileSync(new URL("../" + name, import.meta.url), "utf8");
   const manifest = JSON.parse(read("tools/manifest.json"));
+  const policy = manifest.creator.contentPolicy;
+  const english = read("llms.txt");
+  for (const key of ["gamblingGames", "disclosures", "variableProbabilities", "fairness", "withdrawals", "playerProtection"]) {
+    assert.ok(english.includes(policy[key]), key);
+  }
+  assert.doesNotMatch(english, /prediction contracts|only actual contestants|spectator trading/i);
   for (const lang of manifest.languages) {
     const guide = read("docs/guides/" + lang + ".md");
     assert.ok(guide.length > 10000 && guide.includes("/developer/mcp"), lang);
+    assert.ok(guide.includes("RTP") && guide.includes("gambling-and-withdrawals"), lang);
     assert.equal(guide.match(/^```/gm).length % 2, 0, lang);
   }
   assert.equal(read("llms.txt"), read("docs/guides/en.md"));

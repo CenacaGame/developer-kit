@@ -17,7 +17,7 @@ Transferli bir oyunla mı karşılaşıyorsunuz? Önce mülkiyet transferini oku
 
 Yaratıcılar kendi *.play.cenaca.com alanları altında bir oyun web sitesini yayınlar. Oyuncular Cenaca aracılığıyla oturum açabilir ve Cenaca check-out aracılığıyla ödeme yaparlar. Oyun web sitesinde herhangi bir opsiyonel indirme barındırıyor. Başarılı yayın, oyunu hemen katalogda görülebilir hale getirir. Yöneticiler daha sonra denetleyebilir ve silebilirsiniz.
 
-Hukukun izin verdiği ve gerekli izinlerin alındığı yerlerde, aynı müsabakada karşılaşan iki oyuncu kendi galibiyetine ayrı ayrı 100 USD koyabilir. Kazanan, açıklanan hizmet bedeli düşüldükten sonra iki katkıyı da alabilir ve kaybeden koyduğu 100 USD’yi kaybeder. Birden çok oyuncu veya takım dereceye göre dağıtım kararlaştırabilir. Oyuncuların gerçek para ödemeleri resmî Cenaca Checkout üzerinden yapılmalıdır.
+Tüm içerik üreticileri, izin verilen ve gerekli lisansların alındığı bölgelerde kumar oyunları yayımlayabilir. Bahis öncesinde oranları, olasılıkları, kazanma koşullarını, ücretleri ve ödeme kurallarını açıklayın. Oyuncuların tüm ödemeleri resmi Cenaca ödeme ekranından yapılmalıdır.
 
 için Sites Hosting siteleri takip etmek DNS. Doğrudan IP barındırma · Bir fikirden başladığınızda, oynanabilir bir oyun oluşturun, kontrollerini test edin ve gerçek ekran görüntüleri yakalayın. Oyunu yönetmek için yaratıcı tarafından yetkilendirilmiş bir sunucuda dağıtın ve arka planlayın. Gerekirse bir alan adı kaydetmeden önce barındırma erişimi veya dağıtım yöntemi isteyin. Cenaca, domain, giriş, check-out ve listelenmeyi sağlar. Çözülmüş hostname üzerinde HTTPS'i kontrol edin ve yayın onayını talep etmeden önce login ve checkout projesini test edin.
 
@@ -30,34 +30,50 @@ Dil kodları /developer/manifest.json içinde listelenir. MCP’de get_integrati
 ```
 {"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"get_integration_guide","arguments":{"language":"en","section":"start"}}}
 
-start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → competitive-predictions → recovery
+start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → gambling-and-withdrawals → recovery
 ```
 
 Oyun devredildiğinde alan adı ve DNS ayarları da alıcının CID’sine aktarılır. Alan adları ve DNS bölümünde Alan adını sil seçeneğini kullanın. Tam adı ve etkilenen oyunları kontrol edin. Alan adını sildiğinizde bağlı oyunlar yayından kaldırılır ve taslakları silinir. Yayın izni, aracılara alan adlarını silme yetkisi vermez. Her oyun alan adı yalnızca bir kez kaydedilebilir. Silindikten sonra hiç kimse aynı adı tekrar kaydedemez.
 
 ## Oyun içeriği ve yaş gereksinimleri
 
-Cenaca, ayrıcalıklı içerik üreticilerinin bir oyunu yayımlamadan önce ilgili bölgede faaliyet gösterme yeterliliğini edinmesini veya belgelemesini şart koşmaz. Bu muafiyet yalnızca Cenaca’nın yayımlama koşulları için geçerlidir. Üreticiler oyunu yayımlamak, tanıtmak veya işletmek için yerel yasaların gerektirdiği izinleri almakla yükümlüdür.
+Tüm içerik üreticileri özel bir statüye gerek olmadan kumar oyunları yayımlayabilir. Cenaca ve içerik üreticileri bu oyunları yalnızca yasal olarak izin verilen ve gerekli lisansların alındığı bölgelerde sunabilir veya tanıtabilir. Her iki taraf da hem faaliyet gösterdikleri yerlerin hem de oyuncuların bulunduğu yerlerin yasalarına uymak zorundadır.
 
-Uygulanacak hukukun izin verdiği ve ilgili işletmecilerin gerekli izinleri aldığı bölgelerde, oyun işletmecisi (içerik üreticisi) müsabaka başlamadan önce yalnızca o tek müsabakanın sonucuna göre hesaplaşmaya bağlanan sözleşmeler çıkarabilir. Bunlara olay, teslim ve opsiyon sözleşmeleri dahildir. Sözleşmeleri yalnızca o müsabakada fiilen yarışan kişiler veya takımlar gönüllü olarak yapabilir ve alıp satabilir. Katılımcılar anlaşmaya göre para, token veya değere dönüştürülebilen eşya koyabilir ve yalnızca kendilerinin ya da kendi takımlarının kararlaştırılan koşulları sağlaması hâlinde ödeme hakkı doğuran sözleşme haklarını tutabilir. Müsabaka bittiği anda sözleşmeler sona erer ve alım satım durur. Resmî sonuç doğrulandıktan sonra işletmeci önceden ilan ettiği tutarda veya oranda hizmet ücreti kesebilir ve kalan tutardan hak kazanan her katılımcının payını kararlaştırılan kurallara göre hesaplayabilir. Ödeme koşullarını karşılayamayanlar koydukları varlıkların kaybını sözleşmeye göre üstlenir. Herhangi bir katkı kabul edilmeden önce kazanma koşulları, dağıtım, ücretler ve eş dereceler, beraberlikler, iptaller ve geçersiz sonuçlar için uygulanacak kurallar ilan edilmelidir. Müsabakaya hile karıştırmak, sonucu tahrif etmek veya sonradan hesaplaşma koşullarını değiştirmek yasaktır. Seyircilerin işlem yapması, birden çok müsabakayı kapsayan bahisler ve bağımsız bahis piyasaları yasaktır. Varlık kazancı veya kaybı tamamen rastlantıya bağlı, katılımcıların eyleminden, stratejisinden veya becerisinden bağımsız oyun mekanikleri yayımlanamaz.
+Oyuncular bahis yapmadan önce tüm oyun kurallarını, bahis türlerini, alt ve üst limitleri, bahis oranlarını, her sonucun gerçekleşme olasılığını, kazanma olasılıklarını ve bunların nasıl hesaplandığını açıkça yayımlayın. Kazanma, kaybetme ve beraberlik koşullarını, ödüllerin nasıl hesaplanıp dağıtıldığını, varsa oyuncuya teorik geri ödeme oranını (RTP), tüm ücretleri, bahislerin sonuçlandırılma ve para çekme koşullarını belirtin. Kesintilerin, hataların, iptallerin ve anlaşmazlıkların nasıl ele alınacağını açıklayın. Kurallar oyun boyunca erişilebilir olmalıdır.
 
-Katılımcıları kabul etmeden önce tüm ödüllerin karşılığını ayırın. Sonuç doğrulandıktan sonra ödüller ilan edilen kurallara göre oyun içi bakiyeye eklenebilir. Maç bittiğinde otomatik transfer gerekmez. Standart siparişler için 72 saatlik gözlem süresi para çekme süresini etkilemez.
+Olasılıklar oyuncu eylemlerine, anlık verilere veya başka etkenlere göre değişiyorsa bu etkenleri ve hesaplama yöntemini açıklayın. Tahmini değerleri açıkça işaretleyin ve kesin olasılıklar gibi sunmayın.
 
-Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+Oyunlar yayımlanan kurallara göre işlemelidir. Bahis oranlarını, olasılıkları veya RTP’yi yanlış göstermek, sonuçlara ya da rastgele sayılara müdahale etmek, oyuncunun kimliğine, bakiyesine, geçmiş sonuçlarına veya yatırdığı tutara göre kazanma şansını gizlice değiştirmek yasaktır. Kabul edilen bahislerin oranları, kazanma veya sonuçlandırma koşulları değiştirilemez. Sahte oyuncular, kazanç kayıtları veya işlemler oluşturmak, ödemeyi etkileyen koşulları gizlemek, garantili kazanç, anapara güvencesi veya risksiz getiri vadetmek yasaktır.
+
+Oyuncuları bahis tutarının tamamını kaybedebilecekleri konusunda açıkça uyarın. 25 yaşından küçük veya yerel yasaların öngördüğü daha yüksek yaş sınırının altındaki kişilerin kumar oynamasına izin vermeyin. Bahis için borç almayı, kayıpları telafi etmek için yeniden oynamayı veya aşırı harcamayı teşvik etmeyin.
+
+Her bahis için geçerli kural sürümünü, oranları, açıklanan olasılıkları, oyuncunun onayladığı tutarı, sonuç kaynağını ve ödeme hesabını kaydedin. Bağlantı kesintilerini, beraberlikleri, iptalleri ve itirazları bahis öncesinde açıklanan kurallara göre inceleyin. Geriye dönük ücret almayın.
+
+Bahisleri veya katılım taleplerini kabul etmeden önce ödüllere yetecek tutarı ayırın. Sonuçlar doğrulandıktan sonra ödüller yayımlanan kurallara göre oyuncuların oyun içi bakiyelerine eklenebilir. Oyun bittiğinde otomatik transfer gerekmez. Standart siparişlerin 72 saatlik gözlem süresi para çekme işlemlerini geciktirmez.
 
 Oyuncuların gerçek para ödemeleri resmî Cenaca Checkout üzerinden yapılmalıdır. Oyun işletmecisi (içerik üreticisi) özel olarak ödeme alamaz, oyuncuları doğrudan cüzdana havaleye yönlendiremez, üçüncü taraf tahsilat kanalı kullanamaz veya resmî ödeme sistemini başka bir yolla atlayamaz.
 
-Bir denetim veya ihbar bu kurala göre yasak bir işlem ya da oyun mekaniğini doğrularsa Cenaca oyunu hemen yayından kaldırır, platformdaki oyun alan adını geri alır ve ilgili DNS kayıtlarını temizler.
+Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+
+İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
+
+İhlal doğrulandığında Cenaca, ihlalin ağırlığına ve geçerli yasalara göre tanıtımı sınırlayabilir, ödemeleri veya hesaplaşmayı askıya alabilir, sözleşme koşulları uyarınca ilgili siparişlerin gelirlerinden kesinti yapıp zarar gören oyunculara tazminat ödeyebilir. Ayrıca oyunu yayından kaldırabilir, platformdaki alan adını geri alıp DNS kayıtlarını silebilir veya yayınlama hakkını kısıtlayabilir ya da iptal edebilir. Cenaca, yasal soruşturmalarda yetkili makamlarla iş birliği yapar.
+
+Ayrıcalıklı içerik üreticilerinin diğer oyunları yayımlamadan önce Cenaca’ya bölgesel faaliyet yetkilerini belgelendirmeleri gerekmez. Kumar kuralları tüm içerik üreticileri için aynıdır. Platformdaki hiçbir statü veya onay, yasal olarak zorunlu lisansların yerini tutmaz.
 
 Etiketli yetişkin oyunları “Yalnızca Yetişkinler” listesinde. Yetişkin içeriği yaratıcının kendi oyun web sitesinde görüntülemeden önce, oyunun yetişkin içerikleri içerdiğini ve oyuncuların yaşlarını girmesini gerektirdiğini açıkça belirtin. Kayıp veya geçersiz yaş, 25 yaşın altındaki veya daha yüksek bir yerel minimumdan aşağıdaki yaş için erişimi engelleyin. Not veya yaş kaydı eksik olan oyunlar listelenecektir. Küçük çocukların cinsel istismarı, onaylı olmayan samimi görüntüler ve diğer yasadışı içerikler yasaktır.
 
-İnsanlar ve yapay zekâ bir oyun ya da güncelleme göndermeden önce gerçek katılımcıları, hak sahipliği ve ödeme koşullarını, sonuç kaynağını, bölgesel izinleri ve ödeme akışını denetlemelidir. Doğrulama kaynağını ve desteklenen ağları önceden yayımlayın. Yasak mekanik veya haricî tahsilat varsa gönderimi durdurun. Yetişkin oyunlarında eksik ve geçersiz yaş, 24 yaş ve uygun yaş durumlarını test edin. Yetişkin içeriği yalnız giriş izninden sonra yüklenmelidir.
+Bir oyunu veya güncellemeyi elle ya da yapay zekâ aracılığıyla göndermeden önce lisansları, bölge ve yaş kısıtlamalarını ve Cenaca ödeme ekranını kontrol edin. Kumar oyunlarında bahis öncesi açıklamaların, özellikle oranların, olasılıkların ve kazanma koşullarının oyunun gerçek işleyişiyle uyumlu olduğunu doğrulayın. Eksiklik veya tutarsızlık varsa gönderimi durdurun. Yetişkin oyunlarında yaş alanının boş bırakıldığı, geçersiz yaş, 24 yaş ve uygun yaş girildiği durumları test edin. Erişim onaylanana kadar yetişkin içeriği yüklenmemelidir.
 
 Ceza sonrası kalan pozitif tutar ağ ücretinden azsa tamamı ağ ücreti adresine bağışlanır. Hizmet bedeli ve geliştiricinin alacağı sıfırdır. Tutar eşitse normal ödeme yapılır.
 
 ## ile yayınlanan bir AI ajanı
 
-Cenaca, ayrıcalıklı içerik üreticilerinin bir oyunu yayımlamadan önce ilgili bölgede faaliyet gösterme yeterliliğini edinmesini veya belgelemesini şart koşmaz. Bu muafiyet yalnızca Cenaca’nın yayımlama koşulları için geçerlidir. Üreticiler oyunu yayımlamak, tanıtmak veya işletmek için yerel yasaların gerektirdiği izinleri almakla yükümlüdür.
+Tüm içerik üreticileri, izin verilen ve gerekli lisansların alındığı bölgelerde kumar oyunları yayımlayabilir. Bahis öncesinde oranları, olasılıkları, kazanma koşullarını, ücretleri ve ödeme kurallarını açıklayın. Oyuncuların tüm ödemeleri resmi Cenaca ödeme ekranından yapılmalıdır.
+
+Ayrıcalıklı içerik üreticilerinin diğer oyunları yayımlamadan önce Cenaca’ya bölgesel faaliyet yetkilerini belgelendirmeleri gerekmez. Kumar kuralları tüm içerik üreticileri için aynıdır. Platformdaki hiçbir statü veya onay, yasal olarak zorunlu lisansların yerini tutmaz.
+
+Bir oyunu veya güncellemeyi elle ya da yapay zekâ aracılığıyla göndermeden önce lisansları, bölge ve yaş kısıtlamalarını ve Cenaca ödeme ekranını kontrol edin. Kumar oyunlarında bahis öncesi açıklamaların, özellikle oranların, olasılıkların ve kazanma koşullarının oyunun gerçek işleyişiyle uyumlu olduğunu doğrulayın. Eksiklik veya tutarsızlık varsa gönderimi durdurun. Yetişkin oyunlarında yaş alanının boş bırakıldığı, geçersiz yaş, 24 yaş ve uygun yaş girildiği durumları test edin. Erişim onaylanana kadar yetişkin içeriği yüklenmemelidir.
 
 için Sites Hosting siteleri takip etmek DNS. Doğrudan IP hosting · Aşağıdaki MCP son noktasına bağlanın. Başlatın, başlatılan bildirimi gönderin, sonra araçları isteyin/list. Aletleri kullanın/call Tam adı ve argümanları ile. Kredi kartı olmadan başlayın. Çağrı begin_creator_authorization ile game_nameÖnceki Önceki yazı: domain_mode ve server_ip. Zaten sahip olduğunuz bir alan için mevcut kullanın. Editler için orijinal game_id içerir.
 
@@ -264,6 +280,8 @@ Cüzdanla giriş imzası yalnızca kimliğinizi doğrular. Her alışverişte Ce
 
 Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
 
+İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
+
 Alıcının CID’sini doğrulayıp seçilen ağdaki güncel sabit yatırma adresini kullanın. Relay ücretlerinden sonra net tutarı kontrol edin. Yanlış adrese gönderim borcu kapatmaz. Kayıplar ve geri alma giderleri üreticiye aittir.
 
 Ödemeden önce CID’yi yeniden sorgulayın. Her ağda tokens gönderilebilecek tokenleri, settlementToken ise ücretlerden sonra hesaba geçen tokeni belirtir. Eski adresler ilk tokeni korur. Adres veya token değişirse tekrar kontrol edin. Yeniden denemeden önce gönderilen işlemleri mutabık hâle getirin.
@@ -297,6 +315,23 @@ node gateway.mjs
 node example.mjs
 ```
 
+```
+POST /developer/v1/orders/batch
+Authorization: Bearer GAME_SERVER_KEY
+Content-Type: application/json
+
+{"ids":["ord_0123456789abcdef0123456789abcdef01234567"]}
+
+// Backend only. Use 1–100 distinct IDs per request. The SDK accepts 1–1000
+// and sends sequential batches. Invalid IDs reject the entire call.
+const {orders, missing} = await api.getOrders(ids);
+// Each order has the same fields as GET /developer/v1/orders/{id}.
+for (const receipt of orders) reconcile(purchasesById.get(receipt.id), receipt);
+// Unknown IDs and IDs from other games both appear in missing.
+// Check missing IDs manually. Never grant items or charge again based on absence.
+// For a retired game, look up receipts individually with api.getOrder(id).
+```
+
 Makbuzu sunucudan düzenli olarak sorgulayın. id, game, buyer_cid, order_ref, item, amount_micros, currency, purpose alanlarını kayıtlı satın almayla karşılaştırın. 1.50 USD için amount_micros="1500000" beklenir. Gerçek öğeleri yalnızca status=paid, purpose=item, test_mode=false koşullarında verin. Benzersiz bir makbuz ID’si kullanın ve envanter güncellemesi ile teslimatı tek işlemde kaydedin. pending/processing durumunda tarayıcı kapansa bile arka planda kontrol edin. expired/cancelled durumunda teslimat yapmayın. Dönüş URL’sine asla güvenmeyin. Ödeme doğrulanır doğrulanmaz, üretici ödemesini beklemeden teslim edin.
 
 Manuel yayın için, hazır alanı seçin, listeleme formunda Server anahtarını açın, anahtarı oluşturun ve arka planınıza yükleyin. Bu, özel bir taslak oluşturur; alanı yeniden açmak aynı oyunu tekrar kullanır ID. Ajan yayınları için, alanı seçtikten sonra issue_game_server_key kullanın. Sahibinin taslak oturumundan check-out'u test edin. Örneğin, içeren örnekler ortaya çıkar GET /player, POST /shop/checkout “MAP-PACK” ile birlikte ve POST /shop/status Gateway’in arkasında Oyun sayfasından aynı kaynaktan talepleri gönderin. Dönüştürülen checkout_url'i tarayıcıda kullanın ve oyunu yeniden açın. Ücretli bir deneme kağıdı, owns_map_pack false bırakmalıdır.
@@ -314,6 +349,8 @@ Ceza sonrası kalan pozitif tutar ağ ücretinden azsa tamamı ağ ücreti adres
 ## Çekim entegrasyonu ve gecikme itirazları
 
 Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+
+İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
 
 Anında ödeme yapılan siparişler dahil, ödeme onayından itibaren 72 saat içinde harcama geçmişinden itiraz edin. Dondurma, standart ödeme sayacını durdurur ancak itiraz süresini uzatmaz. Süre geçtiyse sipariş numaranızla desteğe ulaşın. Yasal haklarınız saklıdır.
 
@@ -399,15 +436,27 @@ Yalıtılmış verilerle yinelenen makbuz ve tıklama, yayın sonrası yeniden b
 
 Birden çok yükleme varsa siparişleri listeleyin ve ödemesi durdurulması gereken her siparişe ayrı itiraz edin. Siparişi bulamaz, giriş yapamaz veya karardan sonra yeni kanıt edinirseniz hemen yardım merkezine başvurup CID, oyun ve kanıtları özel olarak gönderin. İşlem özeti olmadan da bildirim yapılabilir. Anahtar, kurtarma sözcükleri, kod veya gizlenmemiş kişisel veri yayımlamayın.
 
-## Yarışma ödülleri ve oyuncu çekim talepleri
+## Kumar oyunları, ödüller ve oyuncuların para çekme işlemleri
 
-Uygulanacak hukukun izin verdiği ve ilgili işletmecilerin gerekli izinleri aldığı bölgelerde, oyun işletmecisi (içerik üreticisi) müsabaka başlamadan önce yalnızca o tek müsabakanın sonucuna göre hesaplaşmaya bağlanan sözleşmeler çıkarabilir. Bunlara olay, teslim ve opsiyon sözleşmeleri dahildir. Sözleşmeleri yalnızca o müsabakada fiilen yarışan kişiler veya takımlar gönüllü olarak yapabilir ve alıp satabilir. Katılımcılar anlaşmaya göre para, token veya değere dönüştürülebilen eşya koyabilir ve yalnızca kendilerinin ya da kendi takımlarının kararlaştırılan koşulları sağlaması hâlinde ödeme hakkı doğuran sözleşme haklarını tutabilir. Müsabaka bittiği anda sözleşmeler sona erer ve alım satım durur. Resmî sonuç doğrulandıktan sonra işletmeci önceden ilan ettiği tutarda veya oranda hizmet ücreti kesebilir ve kalan tutardan hak kazanan her katılımcının payını kararlaştırılan kurallara göre hesaplayabilir. Ödeme koşullarını karşılayamayanlar koydukları varlıkların kaybını sözleşmeye göre üstlenir. Herhangi bir katkı kabul edilmeden önce kazanma koşulları, dağıtım, ücretler ve eş dereceler, beraberlikler, iptaller ve geçersiz sonuçlar için uygulanacak kurallar ilan edilmelidir. Müsabakaya hile karıştırmak, sonucu tahrif etmek veya sonradan hesaplaşma koşullarını değiştirmek yasaktır. Seyircilerin işlem yapması, birden çok müsabakayı kapsayan bahisler ve bağımsız bahis piyasaları yasaktır. Varlık kazancı veya kaybı tamamen rastlantıya bağlı, katılımcıların eyleminden, stratejisinden veya becerisinden bağımsız oyun mekanikleri yayımlanamaz.
+Tüm içerik üreticileri özel bir statüye gerek olmadan kumar oyunları yayımlayabilir. Cenaca ve içerik üreticileri bu oyunları yalnızca yasal olarak izin verilen ve gerekli lisansların alındığı bölgelerde sunabilir veya tanıtabilir. Her iki taraf da hem faaliyet gösterdikleri yerlerin hem de oyuncuların bulunduğu yerlerin yasalarına uymak zorundadır.
+
+Oyuncular bahis yapmadan önce tüm oyun kurallarını, bahis türlerini, alt ve üst limitleri, bahis oranlarını, her sonucun gerçekleşme olasılığını, kazanma olasılıklarını ve bunların nasıl hesaplandığını açıkça yayımlayın. Kazanma, kaybetme ve beraberlik koşullarını, ödüllerin nasıl hesaplanıp dağıtıldığını, varsa oyuncuya teorik geri ödeme oranını (RTP), tüm ücretleri, bahislerin sonuçlandırılma ve para çekme koşullarını belirtin. Kesintilerin, hataların, iptallerin ve anlaşmazlıkların nasıl ele alınacağını açıklayın. Kurallar oyun boyunca erişilebilir olmalıdır.
+
+Olasılıklar oyuncu eylemlerine, anlık verilere veya başka etkenlere göre değişiyorsa bu etkenleri ve hesaplama yöntemini açıklayın. Tahmini değerleri açıkça işaretleyin ve kesin olasılıklar gibi sunmayın.
+
+Oyunlar yayımlanan kurallara göre işlemelidir. Bahis oranlarını, olasılıkları veya RTP’yi yanlış göstermek, sonuçlara ya da rastgele sayılara müdahale etmek, oyuncunun kimliğine, bakiyesine, geçmiş sonuçlarına veya yatırdığı tutara göre kazanma şansını gizlice değiştirmek yasaktır. Kabul edilen bahislerin oranları, kazanma veya sonuçlandırma koşulları değiştirilemez. Sahte oyuncular, kazanç kayıtları veya işlemler oluşturmak, ödemeyi etkileyen koşulları gizlemek, garantili kazanç, anapara güvencesi veya risksiz getiri vadetmek yasaktır.
+
+Oyuncuları bahis tutarının tamamını kaybedebilecekleri konusunda açıkça uyarın. 25 yaşından küçük veya yerel yasaların öngördüğü daha yüksek yaş sınırının altındaki kişilerin kumar oynamasına izin vermeyin. Bahis için borç almayı, kayıpları telafi etmek için yeniden oynamayı veya aşırı harcamayı teşvik etmeyin.
+
+Her bahis için geçerli kural sürümünü, oranları, açıklanan olasılıkları, oyuncunun onayladığı tutarı, sonuç kaynağını ve ödeme hesabını kaydedin. Bağlantı kesintilerini, beraberlikleri, iptalleri ve itirazları bahis öncesinde açıklanan kurallara göre inceleyin. Geriye dönük ücret almayın.
 
 Oyuncuların gerçek para ödemeleri resmî Cenaca Checkout üzerinden yapılmalıdır. Oyun işletmecisi (içerik üreticisi) özel olarak ödeme alamaz, oyuncuları doğrudan cüzdana havaleye yönlendiremez, üçüncü taraf tahsilat kanalı kullanamaz veya resmî ödeme sistemini başka bir yolla atlayamaz.
 
-Katılımcıları kabul etmeden önce tüm ödüllerin karşılığını ayırın. Sonuç doğrulandıktan sonra ödüller ilan edilen kurallara göre oyun içi bakiyeye eklenebilir. Maç bittiğinde otomatik transfer gerekmez. Standart siparişler için 72 saatlik gözlem süresi para çekme süresini etkilemez.
+Bahisleri veya katılım taleplerini kabul etmeden önce ödüllere yetecek tutarı ayırın. Sonuçlar doğrulandıktan sonra ödüller yayımlanan kurallara göre oyuncuların oyun içi bakiyelerine eklenebilir. Oyun bittiğinde otomatik transfer gerekmez. Standart siparişlerin 72 saatlik gözlem süresi para çekme işlemlerini geciktirmez.
 
 Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+
+İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
 
 Alıcının CID’sini doğrulayıp seçilen ağdaki güncel sabit yatırma adresini kullanın. Relay ücretlerinden sonra net tutarı kontrol edin. Yanlış adrese gönderim borcu kapatmaz. Kayıplar ve geri alma giderleri üreticiye aittir.
 

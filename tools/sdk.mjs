@@ -37,6 +37,28 @@ export function createCenaca({gameId,serverKey,platform="https://game.cenaca.com
     verifyAccess:accessToken=>request("access/verify",{access_token:accessToken}),
     exchange:({code,state})=>request("session",{game:gameId,code,state}),
     createOrder:({playerSession,orderRef,item,amount})=>request("orders",{player_session:playerSession,order_ref:orderRef,item,amount,currency:"USD"}),
-    getOrder:id=>request("orders/"+encodeURIComponent(id))
+    getOrder:id=>request("orders/"+encodeURIComponent(id)),
+    async getOrders(ids){
+      if(!Array.isArray(ids)||!ids.length||ids.length>1000)throw Error("Supply 1 to 1000 distinct order IDs");
+      const requested=[...ids];
+      if(new Set(requested).size!==requested.length||!requested.every(id=>typeof id==="string"&&/^ord_[a-f0-9]{40}$/.test(id)))
+        throw Error("Supply 1 to 1000 distinct order IDs");
+      const byId=new Map();
+      // A request must account for every ID once, including IDs not found.
+      // Never expose a partial result after a malformed page or a failed call.
+      const invalid=()=>Object.assign(Error("Invalid Cenaca order batch"),{status:502});
+      for(let i=0;i<requested.length;i+=100){
+        const batch=requested.slice(i,i+100),remaining=new Set(batch);
+        const {orders,missing}=await request("orders/batch",{ids:batch});
+        if(!Array.isArray(orders)||!Array.isArray(missing)||orders.length+missing.length!==batch.length)throw invalid();
+        for(const row of orders){
+          if(row?.game!==gameId||!remaining.delete(row.id))throw invalid();
+          byId.set(row.id,row);
+        }
+        for(const id of missing)if(!remaining.delete(id))throw invalid();
+        if(remaining.size)throw invalid();
+      }
+      return {orders:requested.filter(id=>byId.has(id)).map(id=>byId.get(id)),missing:requested.filter(id=>!byId.has(id))};
+    }
   });
 }

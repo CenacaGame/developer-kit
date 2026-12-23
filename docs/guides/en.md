@@ -17,7 +17,7 @@ Taking over a transferred game? Read ownership-transfer first and use the origin
 
 Creators publish a game website under their own *.play.cenaca.com domain. Players sign in via Cenaca and pay through Cenaca checkout. Host any optional downloads on the game website. Successful publication makes the game immediately visible in the catalog. Administrators can inspect and delist it later.
 
-Where lawful and duly authorized, two players competing against each other may each stake 100 USD on winning their own match. They may agree that the winner receives their combined stakes less the disclosed service fee and the loser loses their 100 USD stake. Multiple contestants or teams may agree on a payout by placement. Player payments in a game must go through official Cenaca Checkout.
+All creators may publish gambling games where lawful and duly licensed. Disclose odds, probabilities, winning conditions, fees and payout rules before betting. All player payments must go through Cenaca Checkout.
 
 For Sites hosting follow sites-dns. Direct IP hosting · When starting from an idea, build a playable game, test its controls and capture real screenshots. Deploy the game and backend on a server the creator authorizes you to manage. Ask for hosting access or a deployment method before registering a domain if needed. Cenaca supplies the domain, login, checkout and listing. Check HTTPS on the resolved hostname and test draft login and checkout before requesting publication confirmation.
 
@@ -30,34 +30,50 @@ Read the guide in your chosen language. Find supported language codes in /develo
 ```
 {"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"get_integration_guide","arguments":{"language":"en","section":"start"}}}
 
-start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → competitive-predictions → recovery
+start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → gambling-and-withdrawals → recovery
 ```
 
 Transferring a game also transfers its linked domain and DNS settings to the receiving CID. To release a domain, open Domains and DNS and choose Delete domain. The browser shows the exact name and affected games for confirmation. Deleting a domain delists the linked games and deletes their drafts. Each game domain can be registered only once. After deletion, no one can register it again. An agent's publishing grant cannot release domains.
 
 ## Game content and age requirements
 
-Cenaca does not require privileged creators to obtain or prove regional operating qualifications before publishing a game. This exemption applies only to Cenaca’s listing requirements. Creators must still obtain any permits that local law requires to publish, promote or operate the game.
+All creators may publish gambling games without privileged status. Cenaca and creators may offer or promote them only where lawful and duly licensed. Both must comply with the laws where they operate and where players are located.
 
-Where applicable law permits the activity and the relevant operators hold the required authorizations, the game operator (creator) may issue contracts before a competitive match begins that settle on the result of that single match, including event contracts, delivery contracts and options. Only actual contestants in that match may voluntarily enter into and trade them. Contestants may be individuals or teams. Each may commit funds, tokens or redeemable items under the contract and may hold only interests that pay out if that contestant or their own team meets the agreed conditions. Contracts expire and trading stops immediately when the match ends. Once the official result is verified, the operator may deduct the service fee at the amount or rate disclosed in advance and calculate each eligible contestant’s share of the remainder under the agreed allocation rules. Contestants who do not qualify for payment bear the loss of their contributions as agreed. Before accepting any contribution, the operator must publish the winning conditions, allocation rules, fees and the treatment of shared placements, draws, cancellations and void results. The operator must not manipulate play, falsify results or change settlement terms after the fact. Spectator trading, cross-match wagering and standalone betting markets are prohibited. Games in which gains or losses of value depend entirely on chance and are independent of contestants’ actions, strategy or skill may not be published.
+Before players bet, publish the full rules, bet types and limits, odds, outcome and winning probabilities and how they are calculated, win, loss and draw conditions, prize calculation and distribution, theoretical return to player (RTP) where applicable, all fees, settlement and withdrawal terms. Explain how interruptions, errors, cancellations and disputes are handled. Keep the rules accessible throughout play.
 
-Before accepting entrants, reserve enough to cover all prizes. Once the result is verified, prizes may be credited to players’ in-game balances under the published rules. The end of a match does not require an automatic transfer to players. The 72-hour observation period for standard orders does not delay withdrawals.
+If probabilities vary with player actions, live data or other factors, explain what affects them and how they are calculated. Clearly label estimates and never present them as exact probabilities.
 
-Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+Games must follow the published rules. Never misstate odds, probabilities or RTP, rig results or random numbers, or secretly adjust win rates based on identity, balance, past results or deposits. Never change odds, win conditions or settlement terms for accepted bets. Fake players, wins or transactions, hidden payout conditions and promises of guaranteed profits, capital protection or risk-free returns are prohibited.
+
+Warn players that they may lose their entire stake. Exclude anyone under 25 or below a higher local age limit. Do not encourage borrowing to bet, chasing losses or excessive spending.
+
+For each bet, keep the rules in force, odds, probability disclosures, amount agreed by the player, result source and payout calculation. Review disconnections, draws, cancellations and disputes under the rules shown before betting. Never impose retroactive fees.
+
+Reserve enough to cover prizes before accepting bets or entries. Once results are verified, you may credit prizes to in-game balances under the published rules. No automatic transfer is required at the end of a game. The 72-hour observation period for standard orders does not delay withdrawals.
 
 Player payments in a game must go through official Cenaca Checkout. Game operators (creators) must not collect payments privately, direct players to transfer funds to a wallet, use third-party payment channels or otherwise bypass Cenaca Checkout.
 
-When an inspection or report confirms that a game includes a transaction or game mechanic prohibited by this rule, Cenaca immediately delists the game, reclaims its platform game domain and clears the corresponding DNS records.
+Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+
+Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
+
+For confirmed violations, depending on severity and applicable law, Cenaca may limit promotion, suspend payments or settlement, deduct proceeds from affected orders and compensate players under the terms, delist the game, reclaim its platform domain and remove DNS records, or restrict or revoke publishing rights. Cenaca will cooperate with lawful investigations.
+
+Privileged creators need not submit proof of regional operating qualifications to Cenaca before listing non-gambling games. The same gambling rules apply to all creators. No platform status or approval replaces a legally required licence.
 
 Label adult games “Adults only” on the listing. Before displaying adult content on the creator’s own game website, clearly state that the game contains adult content and require players to enter their age. Block access for a missing or invalid age, an age under 25, or an age below a higher local minimum. Games missing the notice or age entry will be delisted. Sexual exploitation of minors, non-consensual intimate imagery and other illegal content are prohibited.
 
-Before a human or AI submits a game or an update, check the actual contestants, holding and payout conditions, result source, territorial permissions and checkout flow. Publish the verification source and supported networks in advance. Stop submission for prohibited mechanics or off-checkout collections. For adult games, test a missing age, an invalid age, age 24 and an eligible age on the game site. Verify that adult content loads only after admission.
+Before manual or AI submission of a game or update, check licences, region and age limits and Cenaca Checkout. For gambling, verify the pre-bet disclosures including odds, probabilities and winning conditions against actual gameplay. Stop if anything is missing or inconsistent. For adult games, test missing and invalid ages, age 24 and an eligible age. Adult content must stay hidden until admission.
 
 If the positive balance after penalties is below the network fee, it is donated in full to the platform network fee address. No service fee is charged and the creator receives zero. An exact fee match is a normal settlement.
 
 ## Publish with an AI agent
 
-Cenaca does not require privileged creators to obtain or prove regional operating qualifications before publishing a game. This exemption applies only to Cenaca’s listing requirements. Creators must still obtain any permits that local law requires to publish, promote or operate the game.
+All creators may publish gambling games where lawful and duly licensed. Disclose odds, probabilities, winning conditions, fees and payout rules before betting. All player payments must go through Cenaca Checkout.
+
+Privileged creators need not submit proof of regional operating qualifications to Cenaca before listing non-gambling games. The same gambling rules apply to all creators. No platform status or approval replaces a legally required licence.
+
+Before manual or AI submission of a game or update, check licences, region and age limits and Cenaca Checkout. For gambling, verify the pre-bet disclosures including odds, probabilities and winning conditions against actual gameplay. Stop if anything is missing or inconsistent. For adult games, test missing and invalid ages, age 24 and an eligible age. Adult content must stay hidden until admission.
 
 For Sites hosting follow sites-dns. Direct IP hosting · Connect to the MCP endpoint below. Initialize, send the initialized notification, then request tools/list. Use tools/call with the exact tool name and arguments. Start without credentials. Call begin_creator_authorization with game_name, prefix, domain_mode and server_ip. Use existing for a domain already owned. For edits include the original game_id.
 
@@ -264,6 +280,8 @@ Signing in with a wallet only verifies your identity. For each purchase, check t
 
 Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
 
+Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
+
 Verify the recipient’s CID and use its current fixed deposit address on the chosen network. Check the net amount due after Relay fees. A payment to another address does not settle the debt. The creator bears losses and recovery costs.
 
 Look up the CID again before sending. Each route’s tokens list names the tokens you can send. The settlementToken field identifies the token credited after fees. Existing addresses retain their original settlement token. If the address or credited token changes, review the payout again before sending. Reconcile any transfer already sent before retrying.
@@ -297,6 +315,23 @@ node gateway.mjs
 node example.mjs
 ```
 
+```
+POST /developer/v1/orders/batch
+Authorization: Bearer GAME_SERVER_KEY
+Content-Type: application/json
+
+{"ids":["ord_0123456789abcdef0123456789abcdef01234567"]}
+
+// Backend only. Use 1–100 distinct IDs per request. The SDK accepts 1–1000
+// and sends sequential batches. Invalid IDs reject the entire call.
+const {orders, missing} = await api.getOrders(ids);
+// Each order has the same fields as GET /developer/v1/orders/{id}.
+for (const receipt of orders) reconcile(purchasesById.get(receipt.id), receipt);
+// Unknown IDs and IDs from other games both appear in missing.
+// Check missing IDs manually. Never grant items or charge again based on absence.
+// For a retired game, look up receipts individually with api.getOrder(id).
+```
+
 Poll the server receipt. Compare id, game, buyer_cid, order_ref, item, amount_micros, currency and purpose with the durable purchase. For 1.50 USD expect amount_micros="1500000". Grant real items only for status=paid, purpose=item and test_mode=false. Use a unique receipt ID and commit inventory and fulfillment together. Pending/processing: retry in the background even after the browser closes. Expired/cancelled: no delivery. Never trust the return URL. Player delivery follows confirmed payment immediately, independently of creator settlement.
 
 For manual publication, choose the ready domain, open Server key in the listing form, generate the key and install it on your backend. This creates a private draft; reopening the domain reuses the same game ID. For agent publication, use issue_game_server_key after selecting the domain. Test the checkout from the owner's draft session. The included example exposes GET /player, POST /shop/checkout with {"sku":"map-pack"}, and POST /shop/status behind the gateway. Send same-origin requests from the game page. Use the returned checkout_url in the browser and re-open the game to reconcile. A paid test receipt must leave owns_map_pack false.
@@ -314,6 +349,8 @@ If the positive balance after penalties is below the network fee, it is donated 
 ## Withdrawal integration and overdue claims
 
 Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+
+Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
 
 File an order appeal in Spending history within 72 hours of payment confirmation, including for instant settlements. A freeze pauses the standard settlement clock but does not extend the appeal deadline. If the deadline has passed, contact support with your order ID. This does not limit your statutory rights.
 
@@ -399,15 +436,27 @@ Using isolated fixtures, test a duplicate top-up receipt, repeated withdrawal cl
 
 If one withdrawal covers several top-ups, list the order IDs and appeal each relevant order whose settlement should be held. If you cannot find an order or sign in, or have new evidence after a decision, contact the platform immediately through the Help center. Share your CID, game and available evidence privately. You can report nonpayment without a transaction hash. Keep keys, recovery phrases, verification codes and unredacted personal details out of public channels.
 
-## Competitive rewards and player withdrawals
+## Gambling games, prizes and player withdrawals
 
-Where applicable law permits the activity and the relevant operators hold the required authorizations, the game operator (creator) may issue contracts before a competitive match begins that settle on the result of that single match, including event contracts, delivery contracts and options. Only actual contestants in that match may voluntarily enter into and trade them. Contestants may be individuals or teams. Each may commit funds, tokens or redeemable items under the contract and may hold only interests that pay out if that contestant or their own team meets the agreed conditions. Contracts expire and trading stops immediately when the match ends. Once the official result is verified, the operator may deduct the service fee at the amount or rate disclosed in advance and calculate each eligible contestant’s share of the remainder under the agreed allocation rules. Contestants who do not qualify for payment bear the loss of their contributions as agreed. Before accepting any contribution, the operator must publish the winning conditions, allocation rules, fees and the treatment of shared placements, draws, cancellations and void results. The operator must not manipulate play, falsify results or change settlement terms after the fact. Spectator trading, cross-match wagering and standalone betting markets are prohibited. Games in which gains or losses of value depend entirely on chance and are independent of contestants’ actions, strategy or skill may not be published.
+All creators may publish gambling games without privileged status. Cenaca and creators may offer or promote them only where lawful and duly licensed. Both must comply with the laws where they operate and where players are located.
+
+Before players bet, publish the full rules, bet types and limits, odds, outcome and winning probabilities and how they are calculated, win, loss and draw conditions, prize calculation and distribution, theoretical return to player (RTP) where applicable, all fees, settlement and withdrawal terms. Explain how interruptions, errors, cancellations and disputes are handled. Keep the rules accessible throughout play.
+
+If probabilities vary with player actions, live data or other factors, explain what affects them and how they are calculated. Clearly label estimates and never present them as exact probabilities.
+
+Games must follow the published rules. Never misstate odds, probabilities or RTP, rig results or random numbers, or secretly adjust win rates based on identity, balance, past results or deposits. Never change odds, win conditions or settlement terms for accepted bets. Fake players, wins or transactions, hidden payout conditions and promises of guaranteed profits, capital protection or risk-free returns are prohibited.
+
+Warn players that they may lose their entire stake. Exclude anyone under 25 or below a higher local age limit. Do not encourage borrowing to bet, chasing losses or excessive spending.
+
+For each bet, keep the rules in force, odds, probability disclosures, amount agreed by the player, result source and payout calculation. Review disconnections, draws, cancellations and disputes under the rules shown before betting. Never impose retroactive fees.
 
 Player payments in a game must go through official Cenaca Checkout. Game operators (creators) must not collect payments privately, direct players to transfer funds to a wallet, use third-party payment channels or otherwise bypass Cenaca Checkout.
 
-Before accepting entrants, reserve enough to cover all prizes. Once the result is verified, prizes may be credited to players’ in-game balances under the published rules. The end of a match does not require an automatic transfer to players. The 72-hour observation period for standard orders does not delay withdrawals.
+Reserve enough to cover prizes before accepting bets or entries. Once results are verified, you may credit prizes to in-game balances under the published rules. No automatic transfer is required at the end of a game. The 72-hour observation period for standard orders does not delay withdrawals.
 
 Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+
+Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
 
 Verify the recipient’s CID and use its current fixed deposit address on the chosen network. Check the net amount due after Relay fees. A payment to another address does not settle the debt. The creator bears losses and recovery costs.
 

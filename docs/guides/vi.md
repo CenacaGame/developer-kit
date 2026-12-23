@@ -17,7 +17,7 @@ Lấy qua một trò chơi chuyển nhượng? Đọc quyền sở hữu chuyể
 
 Các nhà sáng tạo xuất bản một trang web trò chơi dưới tên miền *.play.cenaca.com của riêng họ. Người chơi đăng nhập qua Cenaca và thanh toán thông qua Cenaca checkout. Host bất kỳ tải xuống tùy chọn nào trên trang web của trò chơi. Xuất bản thành công làm cho trò chơi ngay lập tức hiển thị trong danh mục. Người quản trị có thể kiểm tra và xóa nó sau đó.
 
-Ở nơi pháp luật cho phép và đã có đủ giấy phép, hai người thực sự thi đấu có thể tự nguyện đặt mỗi người 100 USD vào chiến thắng của mình trong chính trận đó. Người thắng có thể nhận cả hai khoản sau khi trừ phí đã công bố, còn người thua mất 100 USD đã góp. Nhiều người hoặc đội có thể thỏa thuận phân chia theo thứ hạng. Mọi khoản thanh toán bằng tiền thật của người chơi phải qua Cenaca Checkout chính thức.
+Mọi nhà sáng tạo đều có thể phát hành trò chơi cờ bạc tại nơi pháp luật cho phép và đã có đủ giấy phép. Phải công bố tỷ lệ trả thưởng, xác suất, điều kiện thắng, phí và quy tắc chi trả trước khi đặt cược. Mọi khoản thanh toán của người chơi phải qua Cenaca Checkout.
 
 Đối với Sites Hosting theo dõi trang web-dns. trực tiếp IP Khi bắt đầu từ một ý tưởng, hãy xây dựng một trò chơi có thể chơi được, kiểm tra các điều khiển của nó và chụp ảnh màn hình thực tế. Phát triển trò chơi và backend trên một máy chủ mà người sáng tạo ủy quyền bạn quản lý. Yêu cầu truy cập lưu trữ hoặc phương pháp triển khai trước khi đăng ký tên miền nếu cần thiết. Cenaca cung cấp tên miền, login, checkout và listing. Kiểm tra HTTPS trên tên máy chủ đã giải quyết và kiểm tra dự thảo đăng nhập và thanh toán trước khi yêu cầu xác nhận xuất bản.
 
@@ -30,34 +30,50 @@ Các mã ngôn ngữ nằm trong /developer/manifest.json. Khi dùng MCP, truy�
 ```
 {"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"get_integration_guide","arguments":{"language":"en","section":"start"}}}
 
-start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → competitive-predictions → recovery
+start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → gambling-and-withdrawals → recovery
 ```
 
 Khi chuyển trò chơi, tên miền và cài đặt DNS cũng được chuyển sang CID nhận. Chọn Xóa tên miền trong mục Tên miền và DNS. Kiểm tra tên đầy đủ và các trò chơi bị ảnh hưởng. Khi xóa tên miền, các trò chơi liên kết sẽ bị gỡ khỏi danh mục và bản nháp của chúng sẽ bị xóa. Quyền phát hành không cho phép tác nhân xóa tên miền. Mỗi tên miền trò chơi chỉ được đăng ký một lần. Sau khi xóa, không ai có thể đăng ký lại tên miền đó.
 
 ## Nội dung trò chơi và yêu cầu tuổi tác
 
-Cenaca không yêu cầu nhà sáng tạo có đặc quyền phải có hoặc chứng minh đủ điều kiện vận hành tại khu vực liên quan trước khi phát hành trò chơi. Miễn trừ này chỉ áp dụng cho điều kiện đăng trò chơi trên Cenaca. Nhà sáng tạo vẫn phải xin các giấy phép mà pháp luật địa phương yêu cầu để phát hành, quảng bá hoặc vận hành trò chơi.
+Mọi nhà sáng tạo đều có thể phát hành trò chơi cờ bạc mà không cần đặc quyền. Cenaca và nhà sáng tạo chỉ được cung cấp hoặc quảng bá các trò chơi này tại nơi pháp luật cho phép và đã có đủ giấy phép cần thiết. Cả hai phải tuân thủ pháp luật tại nơi hoạt động và nơi người chơi đang ở.
 
-Tại nơi luật áp dụng cho phép và các bên vận hành liên quan có đủ giấy phép cần thiết, đơn vị vận hành trò chơi (nhà sáng tạo) có thể phát hành trước giờ thi đấu các hợp đồng được quyết toán theo kết quả của riêng trận đấu đó, bao gồm hợp đồng sự kiện, hợp đồng giao nhận và hợp đồng quyền chọn. Chỉ cá nhân hoặc đội thực sự thi đấu trong trận mới được tự nguyện giao kết và giao dịch. Mỗi bên có thể góp tiền, token hoặc vật phẩm có thể quy đổi theo thỏa thuận, và chỉ được nắm giữ quyền nhận thanh toán khi chính mình hoặc đội của mình đạt điều kiện đã định. Hợp đồng đáo hạn và giao dịch chấm dứt ngay khi trận đấu kết thúc. Sau khi xác minh kết quả chính thức, đơn vị vận hành có thể trừ phí dịch vụ theo số tiền hoặc tỷ lệ công bố trước rồi tính phần còn lại mà mỗi bên đủ điều kiện được hưởng theo quy tắc đã thỏa thuận. Bên không đạt điều kiện nhận tiền chịu tổn thất đối với phần đóng góp của mình theo thỏa thuận. Trước khi nhận bất kỳ khoản góp nào, đơn vị vận hành phải công bố điều kiện thắng, cách chia, biểu phí và cách xử lý đồng hạng, hòa, hủy trận hoặc kết quả vô hiệu. Cấm thao túng trận đấu, làm sai lệch kết quả hoặc sửa điều kiện quyết toán sau đó. Cấm khán giả giao dịch, đặt cược liên trận và mở thị trường cá cược độc lập. Cấm phát hành cơ chế mà việc được hay mất tài sản hoàn toàn ngẫu nhiên, không liên quan đến thao tác, chiến thuật hoặc kỹ năng của người thi đấu.
+Trước khi người chơi đặt cược, hãy công khai đầy đủ luật chơi, cách cược, mức cược tối thiểu và tối đa, từng tỷ lệ trả thưởng, xác suất của từng kết quả và xác suất trúng thưởng cùng cách tính, điều kiện xác định thắng, thua hoặc hòa, cách tính và phân chia tiền thưởng, tỷ lệ hoàn trả lý thuyết cho người chơi (RTP) nếu áp dụng, mọi khoản phí, cách quyết toán và điều kiện rút tiền. Nêu rõ cách xử lý gián đoạn, lỗi, hủy cược và tranh chấp. Người chơi phải có thể xem luật bất cứ lúc nào trong khi chơi.
 
-Hãy chuẩn bị đủ tiền thưởng trước khi nhận người tham gia. Sau khi xác minh kết quả, có thể cộng tiền thưởng vào số dư trong trò chơi theo quy tắc đã công bố. Không bắt buộc tự động chuyển tiền khi trận đấu kết thúc. Thời gian theo dõi 72 giờ của đơn hàng thông thường không ảnh hưởng đến hạn rút tiền.
+Nếu xác suất thay đổi theo thao tác của người chơi, dữ liệu thời gian thực hay yếu tố khác, phải giải thích các yếu tố ảnh hưởng và cách tính. Ghi rõ các giá trị ước tính và không trình bày chúng như xác suất chính xác.
 
-Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+Trò chơi phải vận hành đúng luật đã công bố. Cấm khai sai tỷ lệ trả thưởng, xác suất hay RTP, thao túng kết quả hoặc số ngẫu nhiên, hoặc âm thầm điều chỉnh xác suất thắng theo danh tính, số dư, lịch sử thắng thua hay số tiền nạp. Không được thay đổi tỷ lệ trả thưởng, điều kiện thắng hay quy tắc quyết toán của các cược đã nhận. Cấm tạo người chơi giả, làm giả lịch sử trúng thưởng hay dữ liệu giao dịch, che giấu điều kiện ảnh hưởng đến số tiền nhận được hoặc cam kết chắc chắn có lãi, bảo toàn vốn hay sinh lời không rủi ro.
+
+Cảnh báo rõ rằng người chơi có thể mất toàn bộ tiền cược. Không cung cấp dịch vụ cờ bạc cho người dưới 25 tuổi hoặc chưa đạt độ tuổi tối thiểu cao hơn theo luật địa phương. Không khuyến khích vay tiền để cược, cố gỡ lỗ hoặc chi tiêu quá mức.
+
+Với từng cược, lưu phiên bản luật áp dụng, tỷ lệ trả thưởng, thông tin xác suất đã công bố, số tiền người chơi xác nhận, nguồn kết quả và căn cứ tính tiền thưởng. Khi mất kết nối, hòa, hủy cược hoặc có tranh chấp về kết quả, hãy xem xét theo luật công bố trước khi đặt cược. Không được truy thu phí.
+
+Hãy chuẩn bị đủ tiền thưởng trước khi nhận cược hay đăng ký tham gia. Sau khi xác minh kết quả, có thể cộng tiền thưởng vào số dư trong trò chơi theo luật đã công bố. Không bắt buộc tự động chuyển tiền cho người chơi ngay khi ván đấu kết thúc. Thời gian theo dõi 72 giờ của đơn hàng thông thường không làm thay đổi thời hạn rút tiền.
 
 Mọi khoản thanh toán bằng tiền thật của người chơi phải qua Cenaca Checkout chính thức. Đơn vị vận hành trò chơi (nhà sáng tạo) không được thu tiền riêng, yêu cầu chuyển trực tiếp vào ví, dùng kênh thu tiền bên thứ ba hoặc dùng cách khác để né cổng thanh toán chính thức.
 
-Nếu kiểm tra hoặc phản ánh xác nhận trò chơi có giao dịch hoặc cơ chế bị cấm theo quy định này, Cenaca sẽ lập tức gỡ trò chơi, thu hồi tên miền trò chơi trên nền tảng và xóa các bản ghi DNS tương ứng.
+Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+
+Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
+
+Khi xác nhận có vi phạm, tùy mức độ và pháp luật áp dụng, Cenaca có thể hạn chế quảng bá, tạm dừng thu tiền hoặc quyết toán, khấu trừ doanh thu từ đơn hàng vi phạm và bồi thường cho người chơi bị thiệt hại theo điều khoản, gỡ trò chơi, thu hồi tên miền do nền tảng cấp và xóa bản ghi DNS, hoặc hạn chế hay thu hồi quyền phát hành. Nếu nghi ngờ có hành vi trái pháp luật, Cenaca sẽ hợp tác điều tra với cơ quan có thẩm quyền theo luật định.
+
+Với trò chơi không có yếu tố cờ bạc, nhà sáng tạo có đặc quyền không cần nộp trước cho Cenaca giấy tờ chứng minh đủ điều kiện hoạt động tại từng khu vực. Mọi nhà sáng tạo đều phải tuân thủ cùng một bộ quy tắc về cờ bạc. Không đặc quyền hay phê duyệt nào của nền tảng có thể thay thế giấy phép pháp luật yêu cầu.
 
 Nhãn các trò chơi dành cho người lớn “Chỉ dành cho người trưởng thành” trong danh sách. Trước khi hiển thị nội dung dành cho người lớn trên trang web trò chơi của nhà sản xuất, hãy nói rõ rằng trò chơi có chứa nội dung cho người lớn và yêu cầu người chơi nhập tuổi của họ. Chặn truy cập cho một tuổi thiếu hoặc vô hiệu, tuổi dưới 25 hoặc tuổi dưới mức tối thiểu địa phương cao hơn. Các trò chơi thiếu thông báo hoặc nhập tuổi sẽ bị xóa. Việc khai thác tình dục trẻ vị thành niên, hình ảnh thân mật không đồng ý và các nội dung bất hợp pháp khác bị cấm.
 
-Trước khi gửi hoặc cập nhật, người và AI cần kiểm tra người thực sự thi đấu, điều kiện nắm giữ và chi trả, nguồn kết quả, giấy phép theo khu vực và luồng thanh toán. Công bố trước nguồn xác minh và mạng hỗ trợ. Dừng gửi nếu có cơ chế bị cấm hoặc thu tiền ngoài cổng chính thức. Với trò chơi người lớn, thử bỏ trống tuổi, tuổi không hợp lệ, 24 tuổi và tuổi đủ điều kiện. Bảo đảm nội dung người lớn chỉ tải sau khi được phép vào.
+Trước khi gửi trò chơi hoặc bản cập nhật theo cách thủ công hay qua AI, hãy kiểm tra giấy phép, giới hạn khu vực và độ tuổi cùng quy trình thanh toán qua Cenaca Checkout. Với trò chơi cờ bạc, đối chiếu từng thông tin công bố trước khi cược, gồm tỷ lệ trả thưởng, xác suất và điều kiện thắng, với cách trò chơi thực sự vận hành. Dừng gửi nếu có mục thiếu hoặc không khớp. Với trò chơi dành cho người lớn, hãy thử bỏ trống tuổi, nhập tuổi không hợp lệ, 24 tuổi và tuổi đủ điều kiện. Không tải nội dung người lớn trước khi xác nhận đủ tuổi.
 
 Nếu số dư sau phạt lớn hơn 0 nhưng thấp hơn phí mạng, toàn bộ số dư được quyên tặng vào địa chỉ phí mạng. Phí dịch vụ và số tiền nhà sáng tạo nhận đều bằng 0. Nếu bằng phí mạng thì quyết toán bình thường.
 
 ## Publish với một agent AI
 
-Cenaca không yêu cầu nhà sáng tạo có đặc quyền phải có hoặc chứng minh đủ điều kiện vận hành tại khu vực liên quan trước khi phát hành trò chơi. Miễn trừ này chỉ áp dụng cho điều kiện đăng trò chơi trên Cenaca. Nhà sáng tạo vẫn phải xin các giấy phép mà pháp luật địa phương yêu cầu để phát hành, quảng bá hoặc vận hành trò chơi.
+Mọi nhà sáng tạo đều có thể phát hành trò chơi cờ bạc tại nơi pháp luật cho phép và đã có đủ giấy phép. Phải công bố tỷ lệ trả thưởng, xác suất, điều kiện thắng, phí và quy tắc chi trả trước khi đặt cược. Mọi khoản thanh toán của người chơi phải qua Cenaca Checkout.
+
+Với trò chơi không có yếu tố cờ bạc, nhà sáng tạo có đặc quyền không cần nộp trước cho Cenaca giấy tờ chứng minh đủ điều kiện hoạt động tại từng khu vực. Mọi nhà sáng tạo đều phải tuân thủ cùng một bộ quy tắc về cờ bạc. Không đặc quyền hay phê duyệt nào của nền tảng có thể thay thế giấy phép pháp luật yêu cầu.
+
+Trước khi gửi trò chơi hoặc bản cập nhật theo cách thủ công hay qua AI, hãy kiểm tra giấy phép, giới hạn khu vực và độ tuổi cùng quy trình thanh toán qua Cenaca Checkout. Với trò chơi cờ bạc, đối chiếu từng thông tin công bố trước khi cược, gồm tỷ lệ trả thưởng, xác suất và điều kiện thắng, với cách trò chơi thực sự vận hành. Dừng gửi nếu có mục thiếu hoặc không khớp. Với trò chơi dành cho người lớn, hãy thử bỏ trống tuổi, nhập tuổi không hợp lệ, 24 tuổi và tuổi đủ điều kiện. Không tải nội dung người lớn trước khi xác nhận đủ tuổi.
 
 Đối với Sites Hosting theo dõi trang web-dns. Direct IP Hosting · Kết nối với MCP Endpoint bên dưới. Initialize, gửi thông báo bắt đầu, sau đó yêu cầu công cụ/list. Sử dụng công cụ/call với tên công cụ chính xác và các đối số. Bắt đầu mà không có credentials Gọi begin_creator_authorization với game_name, tiền tố, domain_mode và server_ip. Sử dụng hiện có cho một miền đã sở hữu. Đối với các chỉnh sửa bao gồm game_id gốc.
 
@@ -264,6 +280,8 @@ Chữ ký đăng nhập ví chỉ xác minh danh tính. Với mỗi đơn, hãy 
 
 Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
 
+Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
+
 Xác minh CID người nhận và dùng địa chỉ nạp cố định hiện tại trên mạng đã chọn. Kiểm tra số tiền thực nhận sau phí Relay. Chuyển sai địa chỉ không xóa nghĩa vụ, nhà sáng tạo chịu tổn thất và phí thu hồi.
 
 Tra lại CID trước khi trả. Trên từng mạng, tokens liệt kê token có thể gửi và settlementToken là token được ghi có sau phí. Địa chỉ cũ vẫn ghi có theo token gốc. Nếu địa chỉ hoặc token thay đổi, hãy kiểm tra lại. Đối soát giao dịch đã gửi trước khi thử lại.
@@ -297,6 +315,23 @@ node gateway.mjs
 node example.mjs
 ```
 
+```
+POST /developer/v1/orders/batch
+Authorization: Bearer GAME_SERVER_KEY
+Content-Type: application/json
+
+{"ids":["ord_0123456789abcdef0123456789abcdef01234567"]}
+
+// Backend only. Use 1–100 distinct IDs per request. The SDK accepts 1–1000
+// and sends sequential batches. Invalid IDs reject the entire call.
+const {orders, missing} = await api.getOrders(ids);
+// Each order has the same fields as GET /developer/v1/orders/{id}.
+for (const receipt of orders) reconcile(purchasesById.get(receipt.id), receipt);
+// Unknown IDs and IDs from other games both appear in missing.
+// Check missing IDs manually. Never grant items or charge again based on absence.
+// For a retired game, look up receipts individually with api.getOrder(id).
+```
+
 Thăm dò biên nhận trên máy chủ. Đối chiếu id, game, buyer_cid, order_ref, item, amount_micros, currency, purpose với bản ghi mua hàng đã lưu. Với 1.50 USD, giá trị cần có là amount_micros="1500000". Chỉ cấp vật phẩm thật khi status=paid, purpose=item, test_mode=false. Dùng ID biên nhận duy nhất và ghi nhận thay đổi kho cùng việc giao hàng trong một giao dịch. Với pending/processing, tiếp tục kiểm tra ngầm kể cả khi trình duyệt đã đóng. Với expired/cancelled, không giao vật phẩm. Không tin URL chuyển về. Giao ngay sau khi thanh toán được xác nhận, độc lập với việc chi trả cho nhà sáng tạo.
 
 Để xuất bản thủ công, hãy chọn miền đã sẵn sàng, mở Server key trong biểu mẫu danh sách, tạo khóa và cài đặt nó trên backend của bạn. Điều này tạo ra một bản phác thảo riêng tư; mở lại tên miền sử dụng ID trò chơi tương tự. Để xuất bản đại lý, hãy sử dụng issue_game_server_key sau khi chọn miền. Kiểm tra checkout từ phiên dự thảo của chủ sở hữu. Các ví dụ bao gồm Exposes GET /player, POST /shop/checkout với {"sku":"map-pack"}, và POST /shop/status Đằng sau Gateway Gửi yêu cầu cùng nguồn gốc từ trang trò chơi. Sử dụng checkout_url trả về trong trình duyệt và mở lại trò chơi để hòa giải. Một hóa đơn kiểm tra trả tiền phải để lại owns_map_pack false.
@@ -314,6 +349,8 @@ Nếu số dư sau phạt lớn hơn 0 nhưng thấp hơn phí mạng, toàn b�
 ## Tích hợp rút tiền và khiếu nại quá hạn
 
 Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+
+Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
 
 Hãy khiếu nại trong lịch sử chi tiêu trong vòng 72 giờ từ khi xác nhận thanh toán, kể cả với đơn quyết toán ngay. Đóng băng tạm dừng thời gian quyết toán thông thường nhưng không gia hạn khiếu nại. Sau thời hạn này, hãy cung cấp mã đơn cho bộ phận hỗ trợ. Quyền theo luật của bạn vẫn được bảo đảm.
 
@@ -399,15 +436,27 @@ Dùng dữ liệu cách ly kiểm thử nhận lặp biên lai, nhấn rút nhi�
 
 Nếu liên quan nhiều lần nạp, liệt kê các mã và khiếu nại riêng từng đơn cần giữ quyết toán. Nếu không đăng nhập được, không tìm thấy đơn hoặc có chứng cứ mới sau khi có quyết định, liên hệ ngay trung tâm trợ giúp, gửi riêng CID, trò chơi và chứng cứ. Có thể báo khi chưa có mã giao dịch. Đừng công khai khóa, cụm khôi phục, mã xác minh hay thông tin cá nhân chưa che.
 
-## Thưởng thi đấu và rút tiền của người chơi
+## Trò chơi cờ bạc, tiền thưởng và việc rút tiền của người chơi
 
-Tại nơi luật áp dụng cho phép và các bên vận hành liên quan có đủ giấy phép cần thiết, đơn vị vận hành trò chơi (nhà sáng tạo) có thể phát hành trước giờ thi đấu các hợp đồng được quyết toán theo kết quả của riêng trận đấu đó, bao gồm hợp đồng sự kiện, hợp đồng giao nhận và hợp đồng quyền chọn. Chỉ cá nhân hoặc đội thực sự thi đấu trong trận mới được tự nguyện giao kết và giao dịch. Mỗi bên có thể góp tiền, token hoặc vật phẩm có thể quy đổi theo thỏa thuận, và chỉ được nắm giữ quyền nhận thanh toán khi chính mình hoặc đội của mình đạt điều kiện đã định. Hợp đồng đáo hạn và giao dịch chấm dứt ngay khi trận đấu kết thúc. Sau khi xác minh kết quả chính thức, đơn vị vận hành có thể trừ phí dịch vụ theo số tiền hoặc tỷ lệ công bố trước rồi tính phần còn lại mà mỗi bên đủ điều kiện được hưởng theo quy tắc đã thỏa thuận. Bên không đạt điều kiện nhận tiền chịu tổn thất đối với phần đóng góp của mình theo thỏa thuận. Trước khi nhận bất kỳ khoản góp nào, đơn vị vận hành phải công bố điều kiện thắng, cách chia, biểu phí và cách xử lý đồng hạng, hòa, hủy trận hoặc kết quả vô hiệu. Cấm thao túng trận đấu, làm sai lệch kết quả hoặc sửa điều kiện quyết toán sau đó. Cấm khán giả giao dịch, đặt cược liên trận và mở thị trường cá cược độc lập. Cấm phát hành cơ chế mà việc được hay mất tài sản hoàn toàn ngẫu nhiên, không liên quan đến thao tác, chiến thuật hoặc kỹ năng của người thi đấu.
+Mọi nhà sáng tạo đều có thể phát hành trò chơi cờ bạc mà không cần đặc quyền. Cenaca và nhà sáng tạo chỉ được cung cấp hoặc quảng bá các trò chơi này tại nơi pháp luật cho phép và đã có đủ giấy phép cần thiết. Cả hai phải tuân thủ pháp luật tại nơi hoạt động và nơi người chơi đang ở.
+
+Trước khi người chơi đặt cược, hãy công khai đầy đủ luật chơi, cách cược, mức cược tối thiểu và tối đa, từng tỷ lệ trả thưởng, xác suất của từng kết quả và xác suất trúng thưởng cùng cách tính, điều kiện xác định thắng, thua hoặc hòa, cách tính và phân chia tiền thưởng, tỷ lệ hoàn trả lý thuyết cho người chơi (RTP) nếu áp dụng, mọi khoản phí, cách quyết toán và điều kiện rút tiền. Nêu rõ cách xử lý gián đoạn, lỗi, hủy cược và tranh chấp. Người chơi phải có thể xem luật bất cứ lúc nào trong khi chơi.
+
+Nếu xác suất thay đổi theo thao tác của người chơi, dữ liệu thời gian thực hay yếu tố khác, phải giải thích các yếu tố ảnh hưởng và cách tính. Ghi rõ các giá trị ước tính và không trình bày chúng như xác suất chính xác.
+
+Trò chơi phải vận hành đúng luật đã công bố. Cấm khai sai tỷ lệ trả thưởng, xác suất hay RTP, thao túng kết quả hoặc số ngẫu nhiên, hoặc âm thầm điều chỉnh xác suất thắng theo danh tính, số dư, lịch sử thắng thua hay số tiền nạp. Không được thay đổi tỷ lệ trả thưởng, điều kiện thắng hay quy tắc quyết toán của các cược đã nhận. Cấm tạo người chơi giả, làm giả lịch sử trúng thưởng hay dữ liệu giao dịch, che giấu điều kiện ảnh hưởng đến số tiền nhận được hoặc cam kết chắc chắn có lãi, bảo toàn vốn hay sinh lời không rủi ro.
+
+Cảnh báo rõ rằng người chơi có thể mất toàn bộ tiền cược. Không cung cấp dịch vụ cờ bạc cho người dưới 25 tuổi hoặc chưa đạt độ tuổi tối thiểu cao hơn theo luật địa phương. Không khuyến khích vay tiền để cược, cố gỡ lỗ hoặc chi tiêu quá mức.
+
+Với từng cược, lưu phiên bản luật áp dụng, tỷ lệ trả thưởng, thông tin xác suất đã công bố, số tiền người chơi xác nhận, nguồn kết quả và căn cứ tính tiền thưởng. Khi mất kết nối, hòa, hủy cược hoặc có tranh chấp về kết quả, hãy xem xét theo luật công bố trước khi đặt cược. Không được truy thu phí.
 
 Mọi khoản thanh toán bằng tiền thật của người chơi phải qua Cenaca Checkout chính thức. Đơn vị vận hành trò chơi (nhà sáng tạo) không được thu tiền riêng, yêu cầu chuyển trực tiếp vào ví, dùng kênh thu tiền bên thứ ba hoặc dùng cách khác để né cổng thanh toán chính thức.
 
-Hãy chuẩn bị đủ tiền thưởng trước khi nhận người tham gia. Sau khi xác minh kết quả, có thể cộng tiền thưởng vào số dư trong trò chơi theo quy tắc đã công bố. Không bắt buộc tự động chuyển tiền khi trận đấu kết thúc. Thời gian theo dõi 72 giờ của đơn hàng thông thường không ảnh hưởng đến hạn rút tiền.
+Hãy chuẩn bị đủ tiền thưởng trước khi nhận cược hay đăng ký tham gia. Sau khi xác minh kết quả, có thể cộng tiền thưởng vào số dư trong trò chơi theo luật đã công bố. Không bắt buộc tự động chuyển tiền cho người chơi ngay khi ván đấu kết thúc. Thời gian theo dõi 72 giờ của đơn hàng thông thường không làm thay đổi thời hạn rút tiền.
 
 Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+
+Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
 
 Xác minh CID người nhận và dùng địa chỉ nạp cố định hiện tại trên mạng đã chọn. Kiểm tra số tiền thực nhận sau phí Relay. Chuyển sai địa chỉ không xóa nghĩa vụ, nhà sáng tạo chịu tổn thất và phí thu hồi.
 

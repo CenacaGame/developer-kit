@@ -17,7 +17,7 @@ Listing: upload_game_media → prepare_game_publication → confirm the full CID
 
 Schöpfer veröffentlichen eine Spiele-Website unter ihrer eigenen Domain *.play.cenaca.com. Spieler melden sich über Cenaca an und zahlen durch Cenaca Checkout. Host alle optionalen Downloads auf der Spiel-Website. Die erfolgreiche Veröffentlichung macht das Spiel sofort im Katalog sichtbar. Administratoren können es später überprüfen und löschen.
 
-Wo dies zulässig ist und die nötigen Genehmigungen vorliegen, können zwei gegeneinander antretende Spieler je 100 USD auf ihren eigenen Sieg setzen. Der Gewinner kann beide Einsätze abzüglich der angekündigten Servicegebühr erhalten, der Verlierer verliert seine 100 USD. Mehrere Spieler oder Teams können eine Verteilung nach Platzierung vereinbaren. Spieler müssen Zahlungen mit echtem Geld über den offiziellen Cenaca Checkout abwickeln.
+Alle Entwickler dürfen Glücksspiele veröffentlichen, wo dies rechtlich zulässig ist und die erforderlichen Lizenzen vorliegen. Legen Sie vor dem Einsatz Quoten, Wahrscheinlichkeiten, Gewinnbedingungen, Gebühren und Auszahlungsregeln offen. Alle Spielerzahlungen müssen über Cenaca Checkout erfolgen.
 
 für Sites Hosting folgt Websites-DNS Direktes IP-Hosting · Wenn Sie von einer Idee aus beginnen, erstellen Sie ein spielbares Spiel, testen Sie seine Steuerungen und erfassen Sie echte Screenshots. Implementieren Sie das Spiel und backend auf einem Server, den der Schöpfer autorisiert Sie zu verwalten. Fragen Sie nach Hosting-Zugriff oder einer Bereitstellungsmethode, bevor Sie bei Bedarf eine Domain registrieren. Cenaca liefert die Domain, Login, Checkout und Listing. Überprüfen Sie HTTPS auf dem gelöschten Hostname und testen Sie den Entwurf von Login und Checkout, bevor Sie die Bestätigung der Veröffentlichung anfordern.
 
@@ -30,34 +30,50 @@ Die Sprachcodes stehen in /developer/manifest.json. Verwende im MCP die Paramete
 ```
 {"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"get_integration_guide","arguments":{"language":"en","section":"start"}}}
 
-start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → competitive-predictions → recovery
+start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → gambling-and-withdrawals → recovery
 ```
 
 Bei einer Spielübertragung gehen die verknüpfte Domain und die DNS-Einstellungen auf die Empfänger-CID über. Wähle unter „Domains und DNS“ die Option „Domain löschen“. Prüfe den Domainnamen und die betroffenen Spiele. Beim Löschen einer Domain werden die verknüpften Spiele aus dem Katalog entfernt und ihre Entwürfe gelöscht. Eine Veröffentlichungsfreigabe erlaubt einem Agenten keine Domainlöschung. Jede Spieldomain kann nur einmal registriert werden. Nach dem Löschen kann sie niemand erneut registrieren.
 
 ## Spiel-Inhalte und Altersanforderungen
 
-Cenaca verlangt von privilegierten Entwicklern vor der Veröffentlichung eines Spiels weder den Erwerb noch den Nachweis einer regionalen Betriebsberechtigung. Diese Ausnahme gilt nur für die Veröffentlichungsvorgaben von Cenaca. Gesetzlich vorgeschriebene Genehmigungen für die Veröffentlichung, Bewerbung oder den Betrieb des Spiels müssen weiterhin eingeholt werden.
+Alle Entwickler können Glücksspiele ohne Sonderstatus veröffentlichen. Cenaca und die Entwickler dürfen sie nur dort anbieten oder bewerben, wo dies zulässig ist und sie über die erforderlichen Lizenzen verfügen. Für beide gelten die Gesetze an ihren Betriebsorten und an den Aufenthaltsorten der Spieler.
 
-Wo das geltende Recht dies erlaubt und die zuständigen Betreiber über die erforderlichen Genehmigungen verfügen, darf der Spielbetreiber (Ersteller) vor Spielbeginn Verträge auf das Ergebnis eines einzelnen Wettkampfs ausgeben, darunter Ereignis-, Liefer- und Optionskontrakte. Nur tatsächlich an diesem Wettkampf teilnehmende Einzelpersonen oder Teams dürfen sie freiwillig abschließen und handeln. Teilnehmende können nach Vereinbarung Geld, Token oder einlösbare Gegenstände einsetzen und nur Rechte halten, deren Auszahlung voraussetzt, dass sie selbst oder ihr eigenes Team die vereinbarten Bedingungen erfüllen. Mit Wettkampfende verfallen die Verträge und der Handel endet sofort. Nach Prüfung des offiziellen Ergebnisses darf der Betreiber die zuvor als Betrag oder Prozentsatz bekannt gegebene Servicegebühr abziehen und die Anteile der berechtigten Teilnehmenden am Restbetrag nach den vereinbarten Regeln berechnen. Wer die Auszahlungsbedingungen nicht erfüllt, trägt den vereinbarten Verlust des eigenen Einsatzes. Vor Annahme von Einsätzen sind Siegbedingungen, Verteilung, Gebühren und die Behandlung von geteilten Platzierungen, Unentschieden, Absagen und ungültigen Ergebnissen zu veröffentlichen. Der Betreiber darf den Wettkampf nicht manipulieren, Ergebnisse fälschen oder Abrechnungsbedingungen nachträglich ändern. Zuschauerhandel, wettkampfübergreifende Wetten und eigenständige Wettmärkte sind verboten. Spielmechaniken, bei denen Vermögensgewinn oder -verlust vollständig vom Zufall und nicht von Handlungen, Strategie oder Können der Teilnehmenden abhängt, dürfen nicht veröffentlicht werden.
+Veröffentlichen Sie vor der Einsatzabgabe die vollständigen Regeln, Wettarten, Mindest- und Höchsteinsätze, Quoten, Wahrscheinlichkeiten aller Ergebnisse und Gewinne samt Berechnung, Bedingungen für Sieg, Niederlage und Unentschieden, Berechnung und Verteilung der Gewinne, gegebenenfalls die theoretische Auszahlungsquote (RTP), alle Gebühren sowie Abrechnungs- und Auszahlungsbedingungen. Erklären Sie, wie Unterbrechungen, Fehler, Stornierungen und Streitfälle behandelt werden. Die Regeln müssen während des gesamten Spiels abrufbar sein.
 
-Reserviere vor der Anmeldung der Teilnehmer das gesamte Preisgeld. Nach Prüfung des Ergebnisses kannst du die Gewinne gemäß den veröffentlichten Regeln dem Spielguthaben gutschreiben. Bei Spielende ist keine automatische Überweisung erforderlich. Die Beobachtungszeit von 72 Stunden bei Standardbestellungen hat keinen Einfluss auf die Auszahlungsfrist.
+Hängen die Wahrscheinlichkeiten von Spielzügen, Echtzeitdaten oder anderen Faktoren ab, erläutern Sie die Einflüsse und die Berechnung. Kennzeichnen Sie Schätzwerte deutlich und geben Sie sie nie als exakte Wahrscheinlichkeiten aus.
 
-Spieler können ihr Spielguthaben über den offiziellen Cenaca Checkout aufladen. Wenn das Spiel Auszahlungen ermöglicht, muss der Entwickler die Zahlung sofort bei Eingang des Auszahlungsantrags veranlassen. Der volle Betrag muss dem Cenaca-Guthaben der Spieler-CID innerhalb von 24 Stunden nach dem ursprünglichen Antrag gutgeschrieben sein. Freigabe oder Übermittlung allein reichen nicht aus. Die Plattformabrechnung verlängert die Frist nicht.
+Spiele müssen den veröffentlichten Regeln folgen. Verboten sind falsche Angaben zu Quoten, Wahrscheinlichkeiten oder RTP, manipulierte Ergebnisse oder Zufallszahlen sowie heimliche Änderungen der Gewinnchancen je nach Identität, Guthaben, bisherigen Ergebnissen oder Einzahlungen. Quoten, Gewinnbedingungen und Abrechnungsregeln angenommener Wetten dürfen nicht geändert werden. Fiktive Spieler, Gewinne oder Transaktionen, versteckte Auszahlungsbedingungen und Versprechen von sicheren Gewinnen, Kapitalerhalt oder risikofreien Renditen sind unzulässig.
+
+Weisen Sie darauf hin, dass Spieler ihren gesamten Einsatz verlieren können. Schließen Sie Personen unter 25 Jahren oder unter einem höheren örtlichen Mindestalter aus. Ermutigen Sie niemanden, für Wetten Geld zu leihen, Verlusten hinterherzujagen oder übermäßig viel auszugeben.
+
+Speichern Sie für jede Wette die geltende Regelfassung, Quoten, Angaben zu Wahrscheinlichkeiten, den bestätigten Einsatz, die Ergebnisquelle und die Gewinnberechnung. Prüfen Sie Verbindungsabbrüche, Unentschieden, Stornierungen und Streitfälle nach den vor der Wette veröffentlichten Regeln. Erheben Sie keine nachträglichen Gebühren.
+
+Halten Sie vor Annahme von Wetten oder Anmeldungen ausreichend Mittel für alle Gewinne bereit. Nach Prüfung der Ergebnisse können Sie die Gewinne gemäß den veröffentlichten Regeln dem Spielguthaben gutschreiben. Eine automatische Überweisung bei Spielende ist nicht erforderlich. Die 72-stündige Beobachtungsfrist für reguläre Bestellungen verzögert Auszahlungen nicht.
 
 Spieler müssen Zahlungen mit echtem Geld über den offiziellen Cenaca Checkout abwickeln. Spielbetreiber (Ersteller) dürfen weder privat kassieren noch Spieler zu direkten Überweisungen an eine Wallet auffordern, externe Zahlungswege verwenden oder den offiziellen Checkout anderweitig umgehen.
 
-Bestätigt eine Prüfung oder Meldung einen nach dieser Regel verbotenen Handel oder Spielmechanismus, entfernt Cenaca das Spiel sofort, zieht dessen Plattform-Spieldomain ein und löscht die zugehörigen DNS-Einträge.
+Spieler können ihr Spielguthaben über den offiziellen Cenaca Checkout aufladen. Wenn das Spiel Auszahlungen ermöglicht, muss der Entwickler die Zahlung sofort bei Eingang des Auszahlungsantrags veranlassen. Der volle Betrag muss dem Cenaca-Guthaben der Spieler-CID innerhalb von 24 Stunden nach dem ursprünglichen Antrag gutgeschrieben sein. Freigabe oder Übermittlung allein reichen nicht aus. Die Plattformabrechnung verlängert die Frist nicht.
+
+Entwickler dürfen Auszahlungen weder wegen ausstehender Abrechnungen noch wegen fehlender Mittel verzögern. Für eine Auszahlung dürfen sie keine zusätzliche Einzahlung, Sicherheitsleistung oder Freischaltgebühr verlangen.
+
+Bei bestätigten Verstößen kann Cenaca je nach Schwere und geltendem Recht Werbung einschränken, Zahlungen oder Abrechnungen aussetzen, Erlöse aus betroffenen Bestellungen einbehalten und geschädigte Spieler vertragsgemäß entschädigen, das Spiel entfernen, die Plattformdomain zurücknehmen und DNS-Einträge löschen oder Veröffentlichungsrechte einschränken oder entziehen. Cenaca arbeitet bei rechtmäßigen Ermittlungen mit den Behörden zusammen.
+
+Bei anderen Spielen müssen privilegierte Entwickler Cenaca vor der Veröffentlichung keinen Nachweis über regionale Betriebserlaubnisse vorlegen. Für Glücksspiele gelten für alle Entwickler dieselben Regeln. Weder ein Plattformstatus noch eine Freigabe ersetzt eine gesetzlich vorgeschriebene Erlaubnis.
 
 Label Spiele für Erwachsene "Nur Erwachsenen" auf der Liste. Bevor Sie Inhalte für Erwachsene auf der eigenen Spiele-Website des Entwicklers anzeigen, müssen Sie klar angeben, dass das Spiel Inhalte für erwachsene enthält und die Spieler dazu verpflichten, ihr Alter einzugeben. Blockieren Sie den Zugang für ein fehlendes oder ungültiges Alter, ein Alter unter 25 Jahren oder ein Alter unter einem höheren lokalen Minimum. Spiele, die die Benachrichtigung oder das Alter fehlen, werden gelöscht. Sexuelle Ausbeutung von Minderjährigen, nicht einvernehmliche Intimbilder und andere illegale Inhalte sind verboten.
 
-Prüfen Sie vor jeder manuellen oder KI-gestützten Einreichung oder Aktualisierung die tatsächlichen Teilnehmenden, Halte- und Auszahlungsbedingungen, Ergebnisquelle, regionalen Genehmigungen und den Zahlungsweg. Prüfquelle und unterstützte Netzwerke vorab veröffentlichen. Bei verbotenen Mechaniken oder externer Zahlung die Einreichung stoppen. Bei Erwachsenenspielen fehlendes, ungültiges, ein Alter von 24 Jahren und ein zulässiges Alter testen. Erwachseneninhalt darf erst nach Freigabe laden.
+Prüfen Sie vor jeder manuellen oder KI-gestützten Einreichung eines Spiels oder Updates die Lizenzen, Gebiets- und Altersbeschränkungen sowie Cenaca Checkout. Gleichen Sie bei Glücksspielen die Angaben vor der Einsatzabgabe, insbesondere Quoten, Wahrscheinlichkeiten und Gewinnbedingungen, mit dem tatsächlichen Spielablauf ab. Stoppen Sie die Einreichung bei Lücken oder Abweichungen. Testen Sie bei Spielen für Erwachsene fehlende und ungültige Altersangaben, das Alter 24 und ein zulässiges Alter. Inhalte für Erwachsene müssen bis zur Freigabe verborgen bleiben.
 
 Liegt der positive Restbetrag nach Abzug der Strafe unter der Netzwerkgebühr, geht er vollständig als Spende an die Adresse für Netzwerkgebühren. Service und Entwickler erhalten nichts. Bei Gleichheit wird regulär abgerechnet.
 
 ## Veröffentlichen Sie mit einem AI-Agent
 
-Cenaca verlangt von privilegierten Entwicklern vor der Veröffentlichung eines Spiels weder den Erwerb noch den Nachweis einer regionalen Betriebsberechtigung. Diese Ausnahme gilt nur für die Veröffentlichungsvorgaben von Cenaca. Gesetzlich vorgeschriebene Genehmigungen für die Veröffentlichung, Bewerbung oder den Betrieb des Spiels müssen weiterhin eingeholt werden.
+Alle Entwickler dürfen Glücksspiele veröffentlichen, wo dies rechtlich zulässig ist und die erforderlichen Lizenzen vorliegen. Legen Sie vor dem Einsatz Quoten, Wahrscheinlichkeiten, Gewinnbedingungen, Gebühren und Auszahlungsregeln offen. Alle Spielerzahlungen müssen über Cenaca Checkout erfolgen.
+
+Bei anderen Spielen müssen privilegierte Entwickler Cenaca vor der Veröffentlichung keinen Nachweis über regionale Betriebserlaubnisse vorlegen. Für Glücksspiele gelten für alle Entwickler dieselben Regeln. Weder ein Plattformstatus noch eine Freigabe ersetzt eine gesetzlich vorgeschriebene Erlaubnis.
+
+Prüfen Sie vor jeder manuellen oder KI-gestützten Einreichung eines Spiels oder Updates die Lizenzen, Gebiets- und Altersbeschränkungen sowie Cenaca Checkout. Gleichen Sie bei Glücksspielen die Angaben vor der Einsatzabgabe, insbesondere Quoten, Wahrscheinlichkeiten und Gewinnbedingungen, mit dem tatsächlichen Spielablauf ab. Stoppen Sie die Einreichung bei Lücken oder Abweichungen. Testen Sie bei Spielen für Erwachsene fehlende und ungültige Altersangaben, das Alter 24 und ein zulässiges Alter. Inhalte für Erwachsene müssen bis zur Freigabe verborgen bleiben.
 
 für Sites Hosting folgt Websites-DNS Direct IP Hosting · Verbinden Sie sich mit dem MCP-Endpunkt unten. Initialisieren, die initialisierte Benachrichtigung senden und dann Tools anfordern/list. Verwenden Sie Werkzeuge/call mit dem genauen Tool-Namen und Argumenten. Beginnen Sie ohne Credentials. Rufen Sie begin_creator_authorization mit game_name, Präfix, domain_mode und server_ip an. Nutzen Sie vorhandene für eine bereits besetzte Domain. Bei den Bearbeitungen ist die ursprüngliche game_id enthalten.
 
@@ -264,6 +280,8 @@ Die Anmeldesignatur bestätigt nur deine Identität. Prüfe bei jedem Kauf Spiel
 
 Spieler können ihr Spielguthaben über den offiziellen Cenaca Checkout aufladen. Wenn das Spiel Auszahlungen ermöglicht, muss der Entwickler die Zahlung sofort bei Eingang des Auszahlungsantrags veranlassen. Der volle Betrag muss dem Cenaca-Guthaben der Spieler-CID innerhalb von 24 Stunden nach dem ursprünglichen Antrag gutgeschrieben sein. Freigabe oder Übermittlung allein reichen nicht aus. Die Plattformabrechnung verlängert die Frist nicht.
 
+Entwickler dürfen Auszahlungen weder wegen ausstehender Abrechnungen noch wegen fehlender Mittel verzögern. Für eine Auszahlung dürfen sie keine zusätzliche Einzahlung, Sicherheitsleistung oder Freischaltgebühr verlangen.
+
 Prüfe die Empfänger-CID und verwende die aktuelle feste Einzahlungsadresse des gewählten Netzwerks. Prüfe den Nettobetrag nach Relay-Gebühren. Eine falsche Überweisung tilgt die Schuld nicht. Verluste und Rückholkosten trägt der Ersteller.
 
 CID vor der Zahlung erneut abfragen. Pro Netzwerk nennt tokens die zulässigen Sendewährungen und settlementToken die Gutschriftwährung nach Gebühren. Frühere Adressen behalten ihre Währung. Bei Änderung der Adresse oder Währung erneut prüfen. Bereits gesendete Zahlungen vor einem neuen Versuch abgleichen.
@@ -297,6 +315,23 @@ node gateway.mjs
 node example.mjs
 ```
 
+```
+POST /developer/v1/orders/batch
+Authorization: Bearer GAME_SERVER_KEY
+Content-Type: application/json
+
+{"ids":["ord_0123456789abcdef0123456789abcdef01234567"]}
+
+// Backend only. Use 1–100 distinct IDs per request. The SDK accepts 1–1000
+// and sends sequential batches. Invalid IDs reject the entire call.
+const {orders, missing} = await api.getOrders(ids);
+// Each order has the same fields as GET /developer/v1/orders/{id}.
+for (const receipt of orders) reconcile(purchasesById.get(receipt.id), receipt);
+// Unknown IDs and IDs from other games both appear in missing.
+// Check missing IDs manually. Never grant items or charge again based on absence.
+// For a retired game, look up receipts individually with api.getOrder(id).
+```
+
 Frage den Beleg serverseitig ab. Vergleiche id, game, buyer_cid, order_ref, item, amount_micros, currency, purpose mit dem dauerhaft gespeicherten Kauf. Erwarte für 1.50 USD den Wert amount_micros="1500000". Gib echte Gegenstände nur frei, wenn status=paid, purpose=item, test_mode=false gilt. Verwende eine eindeutige Beleg-ID und buche Inventar und Lieferung in derselben Transaktion. Bei pending/processing im Hintergrund weiter prüfen, selbst nach Schließen des Browsers. Bei expired/cancelled nichts ausliefern. Vertraue niemals der Rückleitungs-URL. Liefere sofort nach Zahlungsbestätigung, unabhängig von der Auszahlung an den Entwickler.
 
 Für die manuelle Veröffentlichung wählen Sie die fertige Domain, öffnen Sie den Server-Taste im Listenformular, generieren Sie den Schlüssel und installieren Sie ihn auf Ihrem Backend. Dadurch wird ein privater Entwurf erstellt; beim erneuten Öffnen der Domain wird dieselbe Spiel-ID wiederverwendet. Verwenden Sie für die Agent-Publikation issue_game_server_key nach der Auswahl der Domain. Testen Sie den Checkout aus der Entwurfssitzung des Eigentümers. Die enthaltenen Beispiele exponieren GET /player, POST /shop/checkout mit {"sku": "map-pack"} und POST /shop/status Hinter dem Gateway. Senden Sie Anfragen aus dem gleichen Ursprung von der Spielseite. Verwenden Sie die zurückgegebene checkout_url im Browser und öffnen Sie das Spiel erneut, um sich zu versöhnen. Ein bezahlter Testbeleg muss owns_map_pack falsch hinterlassen.
@@ -314,6 +349,8 @@ Liegt der positive Restbetrag nach Abzug der Strafe unter der Netzwerkgebühr, g
 ## Integration von Auszahlungen und Beschwerden bei Fristüberschreitung
 
 Spieler können ihr Spielguthaben über den offiziellen Cenaca Checkout aufladen. Wenn das Spiel Auszahlungen ermöglicht, muss der Entwickler die Zahlung sofort bei Eingang des Auszahlungsantrags veranlassen. Der volle Betrag muss dem Cenaca-Guthaben der Spieler-CID innerhalb von 24 Stunden nach dem ursprünglichen Antrag gutgeschrieben sein. Freigabe oder Übermittlung allein reichen nicht aus. Die Plattformabrechnung verlängert die Frist nicht.
+
+Entwickler dürfen Auszahlungen weder wegen ausstehender Abrechnungen noch wegen fehlender Mittel verzögern. Für eine Auszahlung dürfen sie keine zusätzliche Einzahlung, Sicherheitsleistung oder Freischaltgebühr verlangen.
 
 Beanstande die Bestellung im Ausgabenverlauf innerhalb von 72 Stunden nach Zahlungsbestätigung, auch bei Sofortabrechnung. Eine Sperre pausiert die reguläre Abrechnung, verlängert aber nicht die Einspruchsfrist. Wende dich danach mit der Bestellnummer an den Support. Deine gesetzlichen Rechte bleiben gewahrt.
 
@@ -399,15 +436,27 @@ Mit isolierten Daten doppelte Belege und Klicks, Neustart nach Übertragung, Tei
 
 Bei mehreren Aufladungen nennen Sie alle Bestellnummern und beanstanden jede Bestellung, deren Abrechnung angehalten werden soll. Fehlt die Bestellung, ist keine Anmeldung möglich oder gibt es nach einer Entscheidung neue Belege, kontaktieren Sie umgehend das Hilfecenter. Senden Sie CID, Spiel und Belege privat. Eine Meldung ist ohne Transaktionshash möglich. Keine Schlüssel, Wiederherstellungsphrasen, Codes oder ungeschwärzten Personendaten öffentlich teilen.
 
-## Wettkampfprämien und Auszahlungen an Spieler
+## Glücksspiele, Gewinne und Auszahlungen an Spieler
 
-Wo das geltende Recht dies erlaubt und die zuständigen Betreiber über die erforderlichen Genehmigungen verfügen, darf der Spielbetreiber (Ersteller) vor Spielbeginn Verträge auf das Ergebnis eines einzelnen Wettkampfs ausgeben, darunter Ereignis-, Liefer- und Optionskontrakte. Nur tatsächlich an diesem Wettkampf teilnehmende Einzelpersonen oder Teams dürfen sie freiwillig abschließen und handeln. Teilnehmende können nach Vereinbarung Geld, Token oder einlösbare Gegenstände einsetzen und nur Rechte halten, deren Auszahlung voraussetzt, dass sie selbst oder ihr eigenes Team die vereinbarten Bedingungen erfüllen. Mit Wettkampfende verfallen die Verträge und der Handel endet sofort. Nach Prüfung des offiziellen Ergebnisses darf der Betreiber die zuvor als Betrag oder Prozentsatz bekannt gegebene Servicegebühr abziehen und die Anteile der berechtigten Teilnehmenden am Restbetrag nach den vereinbarten Regeln berechnen. Wer die Auszahlungsbedingungen nicht erfüllt, trägt den vereinbarten Verlust des eigenen Einsatzes. Vor Annahme von Einsätzen sind Siegbedingungen, Verteilung, Gebühren und die Behandlung von geteilten Platzierungen, Unentschieden, Absagen und ungültigen Ergebnissen zu veröffentlichen. Der Betreiber darf den Wettkampf nicht manipulieren, Ergebnisse fälschen oder Abrechnungsbedingungen nachträglich ändern. Zuschauerhandel, wettkampfübergreifende Wetten und eigenständige Wettmärkte sind verboten. Spielmechaniken, bei denen Vermögensgewinn oder -verlust vollständig vom Zufall und nicht von Handlungen, Strategie oder Können der Teilnehmenden abhängt, dürfen nicht veröffentlicht werden.
+Alle Entwickler können Glücksspiele ohne Sonderstatus veröffentlichen. Cenaca und die Entwickler dürfen sie nur dort anbieten oder bewerben, wo dies zulässig ist und sie über die erforderlichen Lizenzen verfügen. Für beide gelten die Gesetze an ihren Betriebsorten und an den Aufenthaltsorten der Spieler.
+
+Veröffentlichen Sie vor der Einsatzabgabe die vollständigen Regeln, Wettarten, Mindest- und Höchsteinsätze, Quoten, Wahrscheinlichkeiten aller Ergebnisse und Gewinne samt Berechnung, Bedingungen für Sieg, Niederlage und Unentschieden, Berechnung und Verteilung der Gewinne, gegebenenfalls die theoretische Auszahlungsquote (RTP), alle Gebühren sowie Abrechnungs- und Auszahlungsbedingungen. Erklären Sie, wie Unterbrechungen, Fehler, Stornierungen und Streitfälle behandelt werden. Die Regeln müssen während des gesamten Spiels abrufbar sein.
+
+Hängen die Wahrscheinlichkeiten von Spielzügen, Echtzeitdaten oder anderen Faktoren ab, erläutern Sie die Einflüsse und die Berechnung. Kennzeichnen Sie Schätzwerte deutlich und geben Sie sie nie als exakte Wahrscheinlichkeiten aus.
+
+Spiele müssen den veröffentlichten Regeln folgen. Verboten sind falsche Angaben zu Quoten, Wahrscheinlichkeiten oder RTP, manipulierte Ergebnisse oder Zufallszahlen sowie heimliche Änderungen der Gewinnchancen je nach Identität, Guthaben, bisherigen Ergebnissen oder Einzahlungen. Quoten, Gewinnbedingungen und Abrechnungsregeln angenommener Wetten dürfen nicht geändert werden. Fiktive Spieler, Gewinne oder Transaktionen, versteckte Auszahlungsbedingungen und Versprechen von sicheren Gewinnen, Kapitalerhalt oder risikofreien Renditen sind unzulässig.
+
+Weisen Sie darauf hin, dass Spieler ihren gesamten Einsatz verlieren können. Schließen Sie Personen unter 25 Jahren oder unter einem höheren örtlichen Mindestalter aus. Ermutigen Sie niemanden, für Wetten Geld zu leihen, Verlusten hinterherzujagen oder übermäßig viel auszugeben.
+
+Speichern Sie für jede Wette die geltende Regelfassung, Quoten, Angaben zu Wahrscheinlichkeiten, den bestätigten Einsatz, die Ergebnisquelle und die Gewinnberechnung. Prüfen Sie Verbindungsabbrüche, Unentschieden, Stornierungen und Streitfälle nach den vor der Wette veröffentlichten Regeln. Erheben Sie keine nachträglichen Gebühren.
 
 Spieler müssen Zahlungen mit echtem Geld über den offiziellen Cenaca Checkout abwickeln. Spielbetreiber (Ersteller) dürfen weder privat kassieren noch Spieler zu direkten Überweisungen an eine Wallet auffordern, externe Zahlungswege verwenden oder den offiziellen Checkout anderweitig umgehen.
 
-Reserviere vor der Anmeldung der Teilnehmer das gesamte Preisgeld. Nach Prüfung des Ergebnisses kannst du die Gewinne gemäß den veröffentlichten Regeln dem Spielguthaben gutschreiben. Bei Spielende ist keine automatische Überweisung erforderlich. Die Beobachtungszeit von 72 Stunden bei Standardbestellungen hat keinen Einfluss auf die Auszahlungsfrist.
+Halten Sie vor Annahme von Wetten oder Anmeldungen ausreichend Mittel für alle Gewinne bereit. Nach Prüfung der Ergebnisse können Sie die Gewinne gemäß den veröffentlichten Regeln dem Spielguthaben gutschreiben. Eine automatische Überweisung bei Spielende ist nicht erforderlich. Die 72-stündige Beobachtungsfrist für reguläre Bestellungen verzögert Auszahlungen nicht.
 
 Spieler können ihr Spielguthaben über den offiziellen Cenaca Checkout aufladen. Wenn das Spiel Auszahlungen ermöglicht, muss der Entwickler die Zahlung sofort bei Eingang des Auszahlungsantrags veranlassen. Der volle Betrag muss dem Cenaca-Guthaben der Spieler-CID innerhalb von 24 Stunden nach dem ursprünglichen Antrag gutgeschrieben sein. Freigabe oder Übermittlung allein reichen nicht aus. Die Plattformabrechnung verlängert die Frist nicht.
+
+Entwickler dürfen Auszahlungen weder wegen ausstehender Abrechnungen noch wegen fehlender Mittel verzögern. Für eine Auszahlung dürfen sie keine zusätzliche Einzahlung, Sicherheitsleistung oder Freischaltgebühr verlangen.
 
 Prüfe die Empfänger-CID und verwende die aktuelle feste Einzahlungsadresse des gewählten Netzwerks. Prüfe den Nettobetrag nach Relay-Gebühren. Eine falsche Überweisung tilgt die Schuld nicht. Verluste und Rückholkosten trägt der Ersteller.
 

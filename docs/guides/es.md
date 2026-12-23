@@ -17,7 +17,7 @@ Si retomas un juego transferido, empieza por ownership-transfer con el ID origin
 
 Aloja el juego en tu propio *.play.cenaca.com e integra el acceso y el pago de Cenaca. Ofrece las descargas opcionales en tu web. Al publicar, el juego aparece inmediatamente en el catálogo y la plataforma puede inspeccionarlo o retirarlo después.
 
-Donde sea lícito y se cuente con los permisos necesarios, dos jugadores que compiten entre sí pueden arriesgar 100 USD cada uno a ganar su propia partida. El ganador puede recibir ambas aportaciones menos la comisión anunciada y el perdedor pierde sus 100 USD. Varios competidores o equipos pueden acordar un reparto por puesto. Los pagos con dinero real de los jugadores deben pasar por Cenaca Checkout oficial.
+Todos los creadores pueden publicar juegos de azar donde sea legal y con las licencias correspondientes. Antes de la apuesta, publica las cuotas, las probabilidades, las condiciones de victoria, los cargos y las reglas de pago. Todos los pagos de los jugadores deben pasar por Cenaca Checkout.
 
 Para Sites, sigue sites-dns. Alojamiento con IP directa · Si partes de una idea, crea una versión jugable, prueba los controles y captura imágenes del juego real. Despliega el juego y el backend en un servidor que el creador te autorice a administrar. Si necesitas acceso, acuerda el alojamiento antes de registrar el dominio. Cenaca ofrece el dominio, el acceso, los pagos y el catálogo. Cuando el DNS esté listo, verifica HTTPS en el dominio y prueba el inicio de sesión y el pago de prueba con el borrador antes de pedir confirmación para publicar.
 
@@ -30,34 +30,50 @@ Lee la guía en tu idioma. Consulta los códigos admitidos en /developer/manifes
 ```
 {"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"get_integration_guide","arguments":{"language":"en","section":"start"}}}
 
-start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → competitive-predictions → recovery
+start → content-policy → publishing → sites-dns → ownership-transfer → login → payments → withdrawal-appeals → gambling-and-withdrawals → recovery
 ```
 
 La transferencia del juego mueve su dominio vinculado y la configuración DNS al CID receptor. Para liberarlo, selecciona Eliminar dominio en Dominios y DNS. Confirma el nombre y los juegos afectados. Eliminar un dominio retira los juegos vinculados y borra sus borradores. Cada dominio de juego solo se puede registrar una vez. Tras eliminarlo, nadie podrá volver a registrarlo. La autorización de publicación del agente no permite liberarlos.
 
 ## Contenido y requisitos de edad
 
-Cenaca no exige a los creadores con privilegios obtener ni acreditar la habilitación regional de operación antes de publicar un juego. La exención solo se aplica a los requisitos de publicación de Cenaca. Los creadores deben obtener los permisos que la legislación local exija para publicar, promocionar u operar el juego.
+Todos los creadores pueden publicar juegos de azar sin necesidad de privilegios. Cenaca y los creadores solo pueden ofrecerlos o promocionarlos donde la ley lo permita y cuenten con las licencias necesarias. Ambos deben cumplir las leyes de los lugares donde operan y donde se encuentran los jugadores.
 
-Donde lo permita la legislación aplicable y los operadores pertinentes cuenten con las autorizaciones necesarias, el operador del juego (creador) podrá emitir antes de la partida contratos que se liquiden según el resultado de esa única competición, incluidos contratos sobre eventos, contratos con entrega y opciones. Solo podrán celebrarlos y negociarlos voluntariamente quienes compitan en esa partida, de forma individual o por equipos. Cada participante podrá aportar fondos, tokens o artículos canjeables según lo acordado y solo podrá mantener derechos cuyo pago dependa de que él o su equipo cumpla las condiciones pactadas. Al finalizar la partida, los contratos vencerán y la negociación cesará de inmediato. Verificado el resultado oficial, el operador podrá deducir la comisión por el importe o porcentaje anunciado y calcular la parte del saldo que corresponde a cada participante según las reglas acordadas. Quien no cumpla las condiciones de pago asumirá la pérdida de su aportación según lo pactado. Antes de recibir aportación alguna, el operador publicará las condiciones de victoria, el reparto, las tarifas y el tratamiento de puestos compartidos, empates, cancelaciones y resultados anulados. Se prohíbe manipular la competición, falsear el resultado o modificar a posteriori las condiciones de liquidación. Se prohíben la negociación por espectadores, las apuestas que abarquen varias partidas y los mercados independientes de apuestas. Tampoco podrán publicarse mecánicas en las que ganar o perder bienes dependa enteramente del azar y sea ajeno a las acciones, la estrategia o la pericia de los participantes.
+Antes de aceptar apuestas, publica las reglas completas, los tipos de apuesta y sus importes mínimos y máximos, las cuotas, las probabilidades de cada resultado y de ganar y cómo se calculan, las condiciones de victoria, derrota y empate, el cálculo y reparto de los premios, el retorno teórico al jugador (RTP) cuando corresponda, todos los cargos y las condiciones de liquidación y retiro. Explica cómo se gestionan las interrupciones, los errores, las cancelaciones y las disputas. Las reglas deben poder consultarse durante toda la partida.
 
-Antes de admitir participantes, reserva todos los premios. Una vez verificado el resultado, puedes abonar los premios al saldo del juego según las reglas publicadas. No se exige una transferencia automática al terminar la partida. Las 72 horas de observación de los pedidos ordinarios no afectan al plazo de retiro.
+Si las probabilidades varían según las acciones del jugador, los datos en tiempo real u otros factores, explica qué influye en ellas y cómo se calculan. Identifica claramente las estimaciones y nunca las presentes como probabilidades exactas.
 
-Los jugadores pueden recargar su saldo del juego a través de Cenaca Checkout. Si el juego admite retiros, el creador debe iniciar el pago en cuanto el jugador lo solicite. El importe íntegro debe llegar al saldo de Cenaca del CID del jugador en un máximo de 24 horas desde la solicitud original. Aprobar o emitir la transferencia no basta. La liquidación de la plataforma no amplía el plazo.
+Los juegos deben cumplir las reglas publicadas. Se prohíbe falsear las cuotas, las probabilidades o el RTP, manipular los resultados o los números aleatorios y cambiar en secreto las probabilidades de ganar según la identidad, el saldo, las ganancias y pérdidas anteriores o los depósitos del jugador. No cambies las cuotas, las condiciones de victoria ni las reglas de liquidación de apuestas ya aceptadas. Se prohíben los jugadores, premios o transacciones ficticios, ocultar condiciones que afecten a los pagos y prometer ganancias seguras, capital garantizado o rentabilidad sin riesgo.
+
+Advierte a los jugadores de que pueden perder toda su apuesta. Impide el acceso a quienes tengan menos de 25 años o no alcancen la edad mínima legal local, si es superior. No fomentes pedir dinero prestado para apostar, perseguir las pérdidas ni gastar en exceso.
+
+Para cada apuesta, conserva la versión vigente de las reglas, las cuotas, las probabilidades comunicadas, el importe confirmado por el jugador, la fuente del resultado y el cálculo del pago. Revisa desconexiones, empates, cancelaciones y disputas según las reglas publicadas antes de la apuesta. Nunca cobres cargos retroactivos.
+
+Antes de aceptar apuestas o inscripciones, reserva fondos suficientes para todos los premios. Una vez verificados los resultados, puedes abonar los premios en el saldo del juego según las reglas publicadas. No se exige una transferencia automática al finalizar la partida. El periodo de observación de 72 horas de los pedidos ordinarios no retrasa los retiros.
 
 Los pagos con dinero real de los jugadores deben pasar por Cenaca Checkout oficial. El operador del juego (creador) no podrá cobrar en privado, pedir transferencias directas a un monedero, utilizar canales de cobro de terceros ni eludir de otro modo el sistema oficial.
 
-Si una inspección o denuncia confirma que un juego incluye una operación o mecánica prohibida por esta regla, Cenaca lo retirará de inmediato, recuperará su dominio de juego de la plataforma y eliminará los registros DNS correspondientes.
+Los jugadores pueden recargar su saldo del juego a través de Cenaca Checkout. Si el juego admite retiros, el creador debe iniciar el pago en cuanto el jugador lo solicite. El importe íntegro debe llegar al saldo de Cenaca del CID del jugador en un máximo de 24 horas desde la solicitud original. Aprobar o emitir la transferencia no basta. La liquidación de la plataforma no amplía el plazo.
+
+Los creadores no pueden demorar el pago por esperar una liquidación ni por falta de fondos. Nunca exijas una recarga adicional, un depósito de garantía ni una comisión de desbloqueo para retirar fondos.
+
+Si se confirma una infracción, según su gravedad y la ley aplicable, Cenaca podrá limitar la promoción, suspender los cobros o la liquidación, descontar ingresos de los pedidos afectados y compensar a los jugadores perjudicados según las condiciones acordadas, retirar el juego, recuperar su dominio en la plataforma y eliminar los registros DNS, o limitar o revocar el derecho a publicar. Cenaca colaborará con las autoridades en sus investigaciones conforme a la ley.
+
+Para los demás juegos, los creadores con privilegios no tienen que acreditar ante Cenaca su autorización regional de explotación antes de publicar. Las mismas reglas sobre juegos de azar se aplican a todos los creadores. Ningún privilegio ni aprobación de la plataforma sustituye las licencias exigidas por ley.
 
 Marca la ficha del juego con «Solo para adultos». Antes de mostrar contenido adulto en la propia web del juego, advierte claramente que contiene material para adultos y pide al jugador que introduzca su edad. Bloquea el acceso si falta la edad, es inválida, es inferior a 25 años o no alcanza un mínimo local superior. Retiraremos los juegos sin aviso o sin control de edad. Se prohíben la explotación sexual de menores, las imágenes íntimas sin consentimiento y cualquier contenido ilegal.
 
-Antes de un envío humano o por IA o de una actualización, revisa participantes reales, condiciones de tenencia y pago, fuente del resultado, permisos territoriales y flujo de pago. Publica de antemano la fuente de verificación y las redes admitidas. Detén el envío ante mecánicas prohibidas o cobros externos. En juegos para adultos, prueba una edad ausente, inválida, de 24 años y una admitida. Comprueba que el contenido para adultos solo se carga tras autorizar el acceso.
+Antes de enviar un juego o una actualización, manualmente o mediante IA, revisa las licencias, las restricciones territoriales y de edad y Cenaca Checkout. En los juegos de azar, comprueba que la información previa a la apuesta, incluidas las cuotas, las probabilidades y las condiciones de victoria, coincide con el funcionamiento real del juego. Detén el envío si falta algún dato o hay discrepancias. En juegos para adultos, prueba los casos de edad sin indicar, no válida, de 24 años y admisible. El contenido para adultos debe permanecer oculto hasta que se autorice el acceso.
 
 Si el saldo positivo tras la penalización es inferior a la comisión de red, se dona íntegramente a la dirección de dicha comisión. El servicio y el creador reciben cero. Si coincide, la liquidación es normal.
 
 ## Publicar con un agente de IA
 
-Cenaca no exige a los creadores con privilegios obtener ni acreditar la habilitación regional de operación antes de publicar un juego. La exención solo se aplica a los requisitos de publicación de Cenaca. Los creadores deben obtener los permisos que la legislación local exija para publicar, promocionar u operar el juego.
+Todos los creadores pueden publicar juegos de azar donde sea legal y con las licencias correspondientes. Antes de la apuesta, publica las cuotas, las probabilidades, las condiciones de victoria, los cargos y las reglas de pago. Todos los pagos de los jugadores deben pasar por Cenaca Checkout.
+
+Para los demás juegos, los creadores con privilegios no tienen que acreditar ante Cenaca su autorización regional de explotación antes de publicar. Las mismas reglas sobre juegos de azar se aplican a todos los creadores. Ningún privilegio ni aprobación de la plataforma sustituye las licencias exigidas por ley.
+
+Antes de enviar un juego o una actualización, manualmente o mediante IA, revisa las licencias, las restricciones territoriales y de edad y Cenaca Checkout. En los juegos de azar, comprueba que la información previa a la apuesta, incluidas las cuotas, las probabilidades y las condiciones de victoria, coincide con el funcionamiento real del juego. Detén el envío si falta algún dato o hay discrepancias. En juegos para adultos, prueba los casos de edad sin indicar, no válida, de 24 años y admisible. El contenido para adultos debe permanecer oculto hasta que se autorice el acceso.
 
 Para Sites, sigue sites-dns. Alojamiento con IP directa · Conéctate al MCP indicado, inicializa, envía la notificación de inicialización y pide tools/list. Llama a tools/call con el nombre y los argumentos exactos. Empieza sin credenciales. Envía game_name, prefix, domain_mode y server_ip a begin_creator_authorization. Usa existing para un dominio propio y el game_id original para editar.
 
@@ -264,6 +280,8 @@ La firma de inicio de sesión solo verifica tu identidad. En cada compra, revisa
 
 Los jugadores pueden recargar su saldo del juego a través de Cenaca Checkout. Si el juego admite retiros, el creador debe iniciar el pago en cuanto el jugador lo solicite. El importe íntegro debe llegar al saldo de Cenaca del CID del jugador en un máximo de 24 horas desde la solicitud original. Aprobar o emitir la transferencia no basta. La liquidación de la plataforma no amplía el plazo.
 
+Los creadores no pueden demorar el pago por esperar una liquidación ni por falta de fondos. Nunca exijas una recarga adicional, un depósito de garantía ni una comisión de desbloqueo para retirar fondos.
+
 Verifica el CID del destinatario y utiliza su dirección de depósito fija actual en la red elegida. Comprueba el importe neto tras las comisiones de Relay. Pagar a otra dirección no liquida la deuda. El creador asume pérdidas y gastos de recuperación.
 
 Consulta de nuevo el CID antes de pagar. La lista tokens de cada red indica qué puedes enviar y settlementToken indica lo que se acredita tras las comisiones. Las direcciones anteriores conservan su moneda original. Si cambia la dirección o la moneda de abono, revisa el pago. Concilia las transferencias ya enviadas antes de reintentar.
@@ -297,6 +315,23 @@ node gateway.mjs
 node example.mjs
 ```
 
+```
+POST /developer/v1/orders/batch
+Authorization: Bearer GAME_SERVER_KEY
+Content-Type: application/json
+
+{"ids":["ord_0123456789abcdef0123456789abcdef01234567"]}
+
+// Backend only. Use 1–100 distinct IDs per request. The SDK accepts 1–1000
+// and sends sequential batches. Invalid IDs reject the entire call.
+const {orders, missing} = await api.getOrders(ids);
+// Each order has the same fields as GET /developer/v1/orders/{id}.
+for (const receipt of orders) reconcile(purchasesById.get(receipt.id), receipt);
+// Unknown IDs and IDs from other games both appear in missing.
+// Check missing IDs manually. Never grant items or charge again based on absence.
+// For a retired game, look up receipts individually with api.getOrder(id).
+```
+
 Consulta el recibo desde el servidor. Compara id, game, buyer_cid, order_ref, item, amount_micros, currency y purpose con el pedido persistido. Para 1.50 USD espera "1500000". Entrega bienes reales solo con status=paid, purpose=item y test_mode=false. Usa un ID de recibo único y confirma inventario y entrega en una sola transacción. Reintenta pending/processing aunque se cierre el navegador. No entregues con expired/cancelled. La URL de retorno no acredita pago. Entrega al confirmarse el pago, independientemente de la liquidación al creador.
 
 Para publicar manualmente, selecciona el dominio listo, abre la clave de servidor en el formulario, genérala e instálala en el backend. El borrador privado conserva su ID al volver al mismo dominio. El agente usa issue_game_server_key tras seleccionarlo. Prueba el cobro en la sesión de borrador del propietario. Desde la página del juego, en el mismo origen y detrás del gateway, usa GET /player, POST /shop/checkout con {"sku":"map-pack"} y POST /shop/status. Abre checkout_url y vuelve a comprobar. Incluso con un recibo de prueba pagado, owns_map_pack debe seguir en false.
@@ -314,6 +349,8 @@ Si el saldo positivo tras la penalización es inferior a la comisión de red, se
 ## Integración de retiros y reclamaciones por retraso
 
 Los jugadores pueden recargar su saldo del juego a través de Cenaca Checkout. Si el juego admite retiros, el creador debe iniciar el pago en cuanto el jugador lo solicite. El importe íntegro debe llegar al saldo de Cenaca del CID del jugador en un máximo de 24 horas desde la solicitud original. Aprobar o emitir la transferencia no basta. La liquidación de la plataforma no amplía el plazo.
+
+Los creadores no pueden demorar el pago por esperar una liquidación ni por falta de fondos. Nunca exijas una recarga adicional, un depósito de garantía ni una comisión de desbloqueo para retirar fondos.
 
 Reclama el pedido en el historial de gastos dentro de las 72 horas siguientes a la confirmación del pago, incluso si la liquidación es inmediata. Un bloqueo pausa la liquidación ordinaria sin ampliar el plazo de reclamación. Después, contacta con soporte con el número de pedido. Tus derechos legales se mantienen.
 
@@ -399,15 +436,27 @@ Con datos aislados prueba duplicación de recibo, clics repetidos, reinicio tras
 
 Si hay varias recargas, enumera sus pedidos y reclama cada uno cuya liquidación deba retenerse. Si no encuentras el pedido, no puedes acceder o tienes pruebas nuevas tras una decisión, contacta de inmediato con el Centro de ayuda y envía CID, juego y pruebas en privado. Puedes reclamar sin hash. No publiques claves, frases de recuperación, códigos ni datos personales sin ocultar.
 
-## Premios de competición y retiros de jugadores
+## Juegos de azar, premios y retiros de los jugadores
 
-Donde lo permita la legislación aplicable y los operadores pertinentes cuenten con las autorizaciones necesarias, el operador del juego (creador) podrá emitir antes de la partida contratos que se liquiden según el resultado de esa única competición, incluidos contratos sobre eventos, contratos con entrega y opciones. Solo podrán celebrarlos y negociarlos voluntariamente quienes compitan en esa partida, de forma individual o por equipos. Cada participante podrá aportar fondos, tokens o artículos canjeables según lo acordado y solo podrá mantener derechos cuyo pago dependa de que él o su equipo cumpla las condiciones pactadas. Al finalizar la partida, los contratos vencerán y la negociación cesará de inmediato. Verificado el resultado oficial, el operador podrá deducir la comisión por el importe o porcentaje anunciado y calcular la parte del saldo que corresponde a cada participante según las reglas acordadas. Quien no cumpla las condiciones de pago asumirá la pérdida de su aportación según lo pactado. Antes de recibir aportación alguna, el operador publicará las condiciones de victoria, el reparto, las tarifas y el tratamiento de puestos compartidos, empates, cancelaciones y resultados anulados. Se prohíbe manipular la competición, falsear el resultado o modificar a posteriori las condiciones de liquidación. Se prohíben la negociación por espectadores, las apuestas que abarquen varias partidas y los mercados independientes de apuestas. Tampoco podrán publicarse mecánicas en las que ganar o perder bienes dependa enteramente del azar y sea ajeno a las acciones, la estrategia o la pericia de los participantes.
+Todos los creadores pueden publicar juegos de azar sin necesidad de privilegios. Cenaca y los creadores solo pueden ofrecerlos o promocionarlos donde la ley lo permita y cuenten con las licencias necesarias. Ambos deben cumplir las leyes de los lugares donde operan y donde se encuentran los jugadores.
+
+Antes de aceptar apuestas, publica las reglas completas, los tipos de apuesta y sus importes mínimos y máximos, las cuotas, las probabilidades de cada resultado y de ganar y cómo se calculan, las condiciones de victoria, derrota y empate, el cálculo y reparto de los premios, el retorno teórico al jugador (RTP) cuando corresponda, todos los cargos y las condiciones de liquidación y retiro. Explica cómo se gestionan las interrupciones, los errores, las cancelaciones y las disputas. Las reglas deben poder consultarse durante toda la partida.
+
+Si las probabilidades varían según las acciones del jugador, los datos en tiempo real u otros factores, explica qué influye en ellas y cómo se calculan. Identifica claramente las estimaciones y nunca las presentes como probabilidades exactas.
+
+Los juegos deben cumplir las reglas publicadas. Se prohíbe falsear las cuotas, las probabilidades o el RTP, manipular los resultados o los números aleatorios y cambiar en secreto las probabilidades de ganar según la identidad, el saldo, las ganancias y pérdidas anteriores o los depósitos del jugador. No cambies las cuotas, las condiciones de victoria ni las reglas de liquidación de apuestas ya aceptadas. Se prohíben los jugadores, premios o transacciones ficticios, ocultar condiciones que afecten a los pagos y prometer ganancias seguras, capital garantizado o rentabilidad sin riesgo.
+
+Advierte a los jugadores de que pueden perder toda su apuesta. Impide el acceso a quienes tengan menos de 25 años o no alcancen la edad mínima legal local, si es superior. No fomentes pedir dinero prestado para apostar, perseguir las pérdidas ni gastar en exceso.
+
+Para cada apuesta, conserva la versión vigente de las reglas, las cuotas, las probabilidades comunicadas, el importe confirmado por el jugador, la fuente del resultado y el cálculo del pago. Revisa desconexiones, empates, cancelaciones y disputas según las reglas publicadas antes de la apuesta. Nunca cobres cargos retroactivos.
 
 Los pagos con dinero real de los jugadores deben pasar por Cenaca Checkout oficial. El operador del juego (creador) no podrá cobrar en privado, pedir transferencias directas a un monedero, utilizar canales de cobro de terceros ni eludir de otro modo el sistema oficial.
 
-Antes de admitir participantes, reserva todos los premios. Una vez verificado el resultado, puedes abonar los premios al saldo del juego según las reglas publicadas. No se exige una transferencia automática al terminar la partida. Las 72 horas de observación de los pedidos ordinarios no afectan al plazo de retiro.
+Antes de aceptar apuestas o inscripciones, reserva fondos suficientes para todos los premios. Una vez verificados los resultados, puedes abonar los premios en el saldo del juego según las reglas publicadas. No se exige una transferencia automática al finalizar la partida. El periodo de observación de 72 horas de los pedidos ordinarios no retrasa los retiros.
 
 Los jugadores pueden recargar su saldo del juego a través de Cenaca Checkout. Si el juego admite retiros, el creador debe iniciar el pago en cuanto el jugador lo solicite. El importe íntegro debe llegar al saldo de Cenaca del CID del jugador en un máximo de 24 horas desde la solicitud original. Aprobar o emitir la transferencia no basta. La liquidación de la plataforma no amplía el plazo.
+
+Los creadores no pueden demorar el pago por esperar una liquidación ni por falta de fondos. Nunca exijas una recarga adicional, un depósito de garantía ni una comisión de desbloqueo para retirar fondos.
 
 Verifica el CID del destinatario y utiliza su dirección de depósito fija actual en la red elegida. Comprueba el importe neto tras las comisiones de Relay. Pagar a otra dirección no liquida la deuda. El creador asume pérdidas y gastos de recuperación.
 
