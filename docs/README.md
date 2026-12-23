@@ -6,7 +6,7 @@
 
 ## Which version should I use?
 
-This release bundles [manifest revision 26](../tools/manifest.json), dated 2026-12-23. These guides are snapshots from the official [developer portal](https://game.cenaca.com/developer). For the latest version, open the portal or request `https://game.cenaca.com/developer/llms.txt?lang=en` with the language code from the manifest.
+This release bundles [manifest revision 27](../tools/manifest.json), dated 2026-12-23. These guides are snapshots from the official [developer portal](https://game.cenaca.com/developer). For the latest version, open the portal or request `https://game.cenaca.com/developer/llms.txt?lang=en` with the language code from the manifest.
 
 Use [English](guides/en.md) for AI integrations. [llms.txt](../llms.txt) contains the same guide. Translations are reading aids. Keep API identifiers and category values exactly as returned by the live schema. The desktop CLI examples in the guides assume you are inside [tools/](../tools) with a separate private listing file.
 

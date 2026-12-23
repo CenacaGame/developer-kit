@@ -53,7 +53,7 @@ Bahisleri veya katılım taleplerini kabul etmeden önce ödüllere yetecek tuta
 
 Oyuncuların gerçek para ödemeleri resmî Cenaca Checkout üzerinden yapılmalıdır. Oyun işletmecisi (içerik üreticisi) özel olarak ödeme alamaz, oyuncuları doğrudan cüzdana havaleye yönlendiremez, üçüncü taraf tahsilat kanalı kullanamaz veya resmî ödeme sistemini başka bir yolla atlayamaz.
 
-Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+Para çekmeye izin veren oyunlarda, para çekmek istiyorsanız her oyun içi bakiye yüklemesinin onaylanmasından itibaren 24 saat içinde talepte bulunmalısınız. Geç yapılan talepler de kabul edilir ancak Cenaca, bundan doğan uyuşmazlıkların hızla ele alınacağını garanti edemez. Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz. Her yüklemenin ayrı bir süresi vardır. Sonraki yüklemeler bu süreyi yeniden başlatmaz. Geç başvuru, içerik üreticisinin ödeme yükümlülüğünü ortadan kaldırmaz ve ödeme onayından itibaren başlayan 72 saatlik standart siparişe itiraz süresini uzatmaz. Bu süre dolduysa sipariş numaranızla destek ekibine başvurun.
 
 İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
 
@@ -278,7 +278,7 @@ Oyuncuların gerçek para ödemeleri resmî Cenaca Checkout üzerinden yapılmal
 
 Cüzdanla giriş imzası yalnızca kimliğinizi doğrular. Her alışverişte Cenaca ödeme sayfasında oyunu, ürünü ve tutarı kontrol edip güvenlik parolanızı girin. Ödeme mevcut CID’nin kullanılabilir bakiyesinden alınır.
 
-Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+Para çekmeye izin veren oyunlarda, para çekmek istiyorsanız her oyun içi bakiye yüklemesinin onaylanmasından itibaren 24 saat içinde talepte bulunmalısınız. Geç yapılan talepler de kabul edilir ancak Cenaca, bundan doğan uyuşmazlıkların hızla ele alınacağını garanti edemez. Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz. Her yüklemenin ayrı bir süresi vardır. Sonraki yüklemeler bu süreyi yeniden başlatmaz. Geç başvuru, içerik üreticisinin ödeme yükümlülüğünü ortadan kaldırmaz ve ödeme onayından itibaren başlayan 72 saatlik standart siparişe itiraz süresini uzatmaz. Bu süre dolduysa sipariş numaranızla destek ekibine başvurun.
 
 İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
 
@@ -348,7 +348,7 @@ Ceza sonrası kalan pozitif tutar ağ ücretinden azsa tamamı ağ ücreti adres
 
 ## Çekim entegrasyonu ve gecikme itirazları
 
-Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+Para çekmeye izin veren oyunlarda, para çekmek istiyorsanız her oyun içi bakiye yüklemesinin onaylanmasından itibaren 24 saat içinde talepte bulunmalısınız. Geç yapılan talepler de kabul edilir ancak Cenaca, bundan doğan uyuşmazlıkların hızla ele alınacağını garanti edemez. Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz. Her yüklemenin ayrı bir süresi vardır. Sonraki yüklemeler bu süreyi yeniden başlatmaz. Geç başvuru, içerik üreticisinin ödeme yükümlülüğünü ortadan kaldırmaz ve ödeme onayından itibaren başlayan 72 saatlik standart siparişe itiraz süresini uzatmaz. Bu süre dolduysa sipariş numaranızla destek ekibine başvurun.
 
 İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
 
@@ -454,7 +454,7 @@ Oyuncuların gerçek para ödemeleri resmî Cenaca Checkout üzerinden yapılmal
 
 Bahisleri veya katılım taleplerini kabul etmeden önce ödüllere yetecek tutarı ayırın. Sonuçlar doğrulandıktan sonra ödüller yayımlanan kurallara göre oyuncuların oyun içi bakiyelerine eklenebilir. Oyun bittiğinde otomatik transfer gerekmez. Standart siparişlerin 72 saatlik gözlem süresi para çekme işlemlerini geciktirmez.
 
-Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz.
+Para çekmeye izin veren oyunlarda, para çekmek istiyorsanız her oyun içi bakiye yüklemesinin onaylanmasından itibaren 24 saat içinde talepte bulunmalısınız. Geç yapılan talepler de kabul edilir ancak Cenaca, bundan doğan uyuşmazlıkların hızla ele alınacağını garanti edemez. Oyuncular oyun içi bakiyelerine resmî Cenaca Checkout üzerinden para yükleyebilir. Oyun para çekmeyi destekliyorsa geliştirici, oyuncu talepte bulunduğu anda ödemeyi başlatmalıdır. Tutarın tamamı ilk talepten itibaren en geç 24 saat içinde oyuncunun CID’sine bağlı Cenaca bakiyesine geçmelidir. Onay veya işlemin yayınlanması tek başına yeterli değildir. Platform ödemesini beklemek süreyi uzatmaz. Her yüklemenin ayrı bir süresi vardır. Sonraki yüklemeler bu süreyi yeniden başlatmaz. Geç başvuru, içerik üreticisinin ödeme yükümlülüğünü ortadan kaldırmaz ve ödeme onayından itibaren başlayan 72 saatlik standart siparişe itiraz süresini uzatmaz. Bu süre dolduysa sipariş numaranızla destek ekibine başvurun.
 
 İçerik üreticileri, hesaplaşmayı bekledikleri veya yeterli paraları olmadığı gerekçesiyle ödemeyi geciktiremez. Para çekmek için ek bakiye yükleme, teminat yatırma veya bloke kaldırma ücreti ödeme şartı konulamaz.
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);

@@ -53,7 +53,7 @@ Reserve enough to cover prizes before accepting bets or entries. Once results ar
 
 Player payments in a game must go through official Cenaca Checkout. Game operators (creators) must not collect payments privately, direct players to transfer funds to a wallet, use third-party payment channels or otherwise bypass Cenaca Checkout.
 
-Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+If a game supports withdrawals and you want to withdraw, you must submit your request within 24 hours of each confirmed in-game top-up. You can still withdraw later, but Cenaca cannot guarantee prompt handling of any resulting dispute. Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline. Each top-up has its own deadline. Later top-ups do not reset it. A late request does not release the creator from paying or extend the standard 72-hour order appeal window, which starts at payment confirmation. If it has closed, contact support with your order ID.
 
 Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
 
@@ -278,7 +278,7 @@ Player payments in a game must go through official Cenaca Checkout. Game operato
 
 Signing in with a wallet only verifies your identity. For each purchase, check the game, item and amount at Cenaca Checkout and confirm with your security password. Payment comes from the current CID’s available balance.
 
-Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+If a game supports withdrawals and you want to withdraw, you must submit your request within 24 hours of each confirmed in-game top-up. You can still withdraw later, but Cenaca cannot guarantee prompt handling of any resulting dispute. Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline. Each top-up has its own deadline. Later top-ups do not reset it. A late request does not release the creator from paying or extend the standard 72-hour order appeal window, which starts at payment confirmation. If it has closed, contact support with your order ID.
 
 Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
 
@@ -348,7 +348,7 @@ If the positive balance after penalties is below the network fee, it is donated 
 
 ## Withdrawal integration and overdue claims
 
-Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+If a game supports withdrawals and you want to withdraw, you must submit your request within 24 hours of each confirmed in-game top-up. You can still withdraw later, but Cenaca cannot guarantee prompt handling of any resulting dispute. Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline. Each top-up has its own deadline. Later top-ups do not reset it. A late request does not release the creator from paying or extend the standard 72-hour order appeal window, which starts at payment confirmation. If it has closed, contact support with your order ID.
 
 Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
 
@@ -454,7 +454,7 @@ Player payments in a game must go through official Cenaca Checkout. Game operato
 
 Reserve enough to cover prizes before accepting bets or entries. Once results are verified, you may credit prizes to in-game balances under the published rules. No automatic transfer is required at the end of a game. The 72-hour observation period for standard orders does not delay withdrawals.
 
-Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline.
+If a game supports withdrawals and you want to withdraw, you must submit your request within 24 hours of each confirmed in-game top-up. You can still withdraw later, but Cenaca cannot guarantee prompt handling of any resulting dispute. Players may top up their in-game balance through the official Cenaca Checkout. If the game allows withdrawals, the creator must initiate payment immediately when the player requests a withdrawal. The full amount due must reach the player’s Cenaca balance for that CID within 24 hours of the original request. Approval or broadcast alone is insufficient. Platform settlement does not extend the deadline. Each top-up has its own deadline. Later top-ups do not reset it. A late request does not release the creator from paying or extend the standard 72-hour order appeal window, which starts at payment confirmation. If it has closed, contact support with your order ID.
 
 Creators must not delay payment while awaiting settlement or because funds are short. Never require a top-up, security deposit or unlocking fee to withdraw.
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);

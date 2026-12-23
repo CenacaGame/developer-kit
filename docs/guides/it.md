@@ -53,7 +53,7 @@ Prima di accettare puntate o iscrizioni, riserva fondi sufficienti per tutti i p
 
 I pagamenti in denaro reale dei giocatori devono passare dal servizio ufficiale Cenaca Checkout. Il gestore del gioco (creatore) non può riscuotere pagamenti privati, chiedere bonifici diretti a un portafoglio, utilizzare canali di incasso di terzi o aggirare in altro modo il servizio ufficiale.
 
-I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine.
+Nei giochi che consentono prelievi, se desideri prelevare devi farne richiesta entro 24 ore dalla conferma di ciascuna ricarica nel gioco. Le richieste tardive sono comunque accettate, ma Cenaca non può garantire una gestione tempestiva delle eventuali controversie che ne derivano. I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine. Ogni ricarica ha una propria scadenza. Le ricariche successive non fanno ripartire il termine. Una richiesta tardiva non esonera il creatore dall’obbligo di pagare né proroga il termine ordinario di 72 ore per contestare l’ordine, che decorre dalla conferma del pagamento. Se il termine è scaduto, contatta l’assistenza indicando l’ID dell’ordine.
 
 I creatori non possono ritardare i pagamenti in attesa della liquidazione o per mancanza di fondi. Non subordinare mai il prelievo a una ricarica, a un deposito cauzionale o al pagamento di una commissione di sblocco.
 
@@ -278,7 +278,7 @@ I pagamenti in denaro reale dei giocatori devono passare dal servizio ufficiale 
 
 La firma di accesso verifica solo la tua identità. Per ogni acquisto controlla gioco, articolo e importo alla cassa ufficiale di Cenaca e conferma con la password di sicurezza. Il pagamento usa il saldo disponibile del CID attuale.
 
-I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine.
+Nei giochi che consentono prelievi, se desideri prelevare devi farne richiesta entro 24 ore dalla conferma di ciascuna ricarica nel gioco. Le richieste tardive sono comunque accettate, ma Cenaca non può garantire una gestione tempestiva delle eventuali controversie che ne derivano. I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine. Ogni ricarica ha una propria scadenza. Le ricariche successive non fanno ripartire il termine. Una richiesta tardiva non esonera il creatore dall’obbligo di pagare né proroga il termine ordinario di 72 ore per contestare l’ordine, che decorre dalla conferma del pagamento. Se il termine è scaduto, contatta l’assistenza indicando l’ID dell’ordine.
 
 I creatori non possono ritardare i pagamenti in attesa della liquidazione o per mancanza di fondi. Non subordinare mai il prelievo a una ricarica, a un deposito cauzionale o al pagamento di una commissione di sblocco.
 
@@ -348,7 +348,7 @@ Se il residuo positivo dopo la penale è inferiore alla commissione di rete, è 
 
 ## Integrazione dei prelievi e reclami per ritardo
 
-I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine.
+Nei giochi che consentono prelievi, se desideri prelevare devi farne richiesta entro 24 ore dalla conferma di ciascuna ricarica nel gioco. Le richieste tardive sono comunque accettate, ma Cenaca non può garantire una gestione tempestiva delle eventuali controversie che ne derivano. I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine. Ogni ricarica ha una propria scadenza. Le ricariche successive non fanno ripartire il termine. Una richiesta tardiva non esonera il creatore dall’obbligo di pagare né proroga il termine ordinario di 72 ore per contestare l’ordine, che decorre dalla conferma del pagamento. Se il termine è scaduto, contatta l’assistenza indicando l’ID dell’ordine.
 
 I creatori non possono ritardare i pagamenti in attesa della liquidazione o per mancanza di fondi. Non subordinare mai il prelievo a una ricarica, a un deposito cauzionale o al pagamento di una commissione di sblocco.
 
@@ -454,7 +454,7 @@ I pagamenti in denaro reale dei giocatori devono passare dal servizio ufficiale 
 
 Prima di accettare puntate o iscrizioni, riserva fondi sufficienti per tutti i premi. Verificati i risultati, puoi accreditare i premi sul saldo di gioco secondo le regole pubblicate. Non è necessario un trasferimento automatico a fine partita. Il periodo di osservazione di 72 ore per gli ordini ordinari non modifica i tempi di prelievo.
 
-I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine.
+Nei giochi che consentono prelievi, se desideri prelevare devi farne richiesta entro 24 ore dalla conferma di ciascuna ricarica nel gioco. Le richieste tardive sono comunque accettate, ma Cenaca non può garantire una gestione tempestiva delle eventuali controversie che ne derivano. I giocatori possono ricaricare il saldo di gioco tramite Cenaca Checkout ufficiale. Se il gioco consente prelievi, il creatore deve avviare il pagamento appena il giocatore lo richiede. L’intero importo dovuto deve arrivare sul saldo Cenaca del CID del giocatore entro 24 ore dalla richiesta iniziale. La sola approvazione o trasmissione della transazione non basta. Il regolamento della piattaforma non proroga il termine. Ogni ricarica ha una propria scadenza. Le ricariche successive non fanno ripartire il termine. Una richiesta tardiva non esonera il creatore dall’obbligo di pagare né proroga il termine ordinario di 72 ore per contestare l’ordine, che decorre dalla conferma del pagamento. Se il termine è scaduto, contatta l’assistenza indicando l’ID dell’ordine.
 
 I creatori non possono ritardare i pagamenti in attesa della liquidazione o per mancanza di fondi. Non subordinare mai il prelievo a una ricarica, a un deposito cauzionale o al pagamento di una commissione di sblocco.
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);

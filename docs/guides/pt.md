@@ -53,7 +53,7 @@ Reserve recursos para cobrir todos os prêmios antes de aceitar apostas ou inscr
 
 Os pagamentos em dinheiro real dos jogadores devem passar pelo Cenaca Checkout oficial. O operador do jogo (criador) não pode cobrar em particular, pedir transferências diretas para carteiras, usar meios de cobrança de terceiros ou contornar o checkout oficial de qualquer outra forma.
 
-Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo.
+Nos jogos que permitem saques, se quiser sacar, você deve fazer a solicitação em até 24 horas após a confirmação de cada recarga no jogo. Solicitações fora do prazo ainda são aceitas, mas a Cenaca não pode garantir uma análise rápida de eventuais disputas decorrentes do atraso. Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo. Cada recarga tem um prazo próprio. Novas recargas não reiniciam esse prazo. Uma solicitação tardia não isenta o criador da obrigação de pagar nem prorroga o prazo padrão de 72 horas para contestar o pedido, contado a partir da confirmação do pagamento. Se o prazo tiver expirado, entre em contato com o suporte e informe o ID do pedido.
 
 Os criadores não podem atrasar pagamentos por falta de fundos ou por aguardarem a liquidação. Nunca exija recarga adicional, caução ou taxa de desbloqueio para liberar um saque.
 
@@ -278,7 +278,7 @@ Os pagamentos em dinheiro real dos jogadores devem passar pelo Cenaca Checkout o
 
 A assinatura de login só verifica sua identidade. A cada compra, confira o jogo, o item e o valor no checkout oficial da Cenaca e confirme com sua senha de segurança. O pagamento sai do saldo disponível do CID atual.
 
-Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo.
+Nos jogos que permitem saques, se quiser sacar, você deve fazer a solicitação em até 24 horas após a confirmação de cada recarga no jogo. Solicitações fora do prazo ainda são aceitas, mas a Cenaca não pode garantir uma análise rápida de eventuais disputas decorrentes do atraso. Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo. Cada recarga tem um prazo próprio. Novas recargas não reiniciam esse prazo. Uma solicitação tardia não isenta o criador da obrigação de pagar nem prorroga o prazo padrão de 72 horas para contestar o pedido, contado a partir da confirmação do pagamento. Se o prazo tiver expirado, entre em contato com o suporte e informe o ID do pedido.
 
 Os criadores não podem atrasar pagamentos por falta de fundos ou por aguardarem a liquidação. Nunca exija recarga adicional, caução ou taxa de desbloqueio para liberar um saque.
 
@@ -348,7 +348,7 @@ Se o saldo positivo após a penalidade for menor que a taxa de rede, o valor ser
 
 ## Integração de saques e contestações por atraso
 
-Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo.
+Nos jogos que permitem saques, se quiser sacar, você deve fazer a solicitação em até 24 horas após a confirmação de cada recarga no jogo. Solicitações fora do prazo ainda são aceitas, mas a Cenaca não pode garantir uma análise rápida de eventuais disputas decorrentes do atraso. Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo. Cada recarga tem um prazo próprio. Novas recargas não reiniciam esse prazo. Uma solicitação tardia não isenta o criador da obrigação de pagar nem prorroga o prazo padrão de 72 horas para contestar o pedido, contado a partir da confirmação do pagamento. Se o prazo tiver expirado, entre em contato com o suporte e informe o ID do pedido.
 
 Os criadores não podem atrasar pagamentos por falta de fundos ou por aguardarem a liquidação. Nunca exija recarga adicional, caução ou taxa de desbloqueio para liberar um saque.
 
@@ -454,7 +454,7 @@ Os pagamentos em dinheiro real dos jogadores devem passar pelo Cenaca Checkout o
 
 Reserve recursos para cobrir todos os prêmios antes de aceitar apostas ou inscrições. Após verificar os resultados, você pode creditar os prêmios no saldo do jogo conforme as regras publicadas. Não é necessário fazer uma transferência automática ao fim da partida. O período de observação de 72 horas dos pedidos comuns não altera o prazo dos saques.
 
-Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo.
+Nos jogos que permitem saques, se quiser sacar, você deve fazer a solicitação em até 24 horas após a confirmação de cada recarga no jogo. Solicitações fora do prazo ainda são aceitas, mas a Cenaca não pode garantir uma análise rápida de eventuais disputas decorrentes do atraso. Os jogadores podem recarregar o saldo do jogo pelo Cenaca Checkout oficial. Se o jogo permitir saques, o criador deve iniciar o pagamento assim que o jogador solicitar o saque. O valor integral deve chegar ao saldo Cenaca do CID do jogador em até 24 horas após a solicitação original. Aprovar ou transmitir a transação não basta. A liquidação da plataforma não estende esse prazo. Cada recarga tem um prazo próprio. Novas recargas não reiniciam esse prazo. Uma solicitação tardia não isenta o criador da obrigação de pagar nem prorroga o prazo padrão de 72 horas para contestar o pedido, contado a partir da confirmação do pagamento. Se o prazo tiver expirado, entre em contato com o suporte e informe o ID do pedido.
 
 Os criadores não podem atrasar pagamentos por falta de fundos ou por aguardarem a liquidação. Nunca exija recarga adicional, caução ou taxa de desbloqueio para liberar um saque.
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);

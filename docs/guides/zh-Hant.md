@@ -53,7 +53,7 @@ start → content-policy → publishing → sites-dns → ownership-transfer →
 
 玩家在遊戲中的所有真實付款必須透過 Cenaca 官方收銀臺完成。遊戲運營方（創作者）不得私下收款、引導玩家直接向錢包轉賬、改用第三方收款渠道或以其他方式繞開官方收銀臺。
 
-玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。
+遊戲支援提現時，如需提現，請務必在每筆遊戲內儲值確認後 24 小時內提出申請。逾期仍可提現，但如發生爭議，Cenaca 不保證能及時處理。 玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。 每筆儲值單獨計時，後續儲值不會重設原期限。逾期申請不免除創作者的付款義務，也不會延長自每筆付款確認起 72 小時的常規訂單申訴期。申訴期已過，可憑訂單編號聯絡客服。
 
 不得以等待結算、資金不足等理由拖延兌付，也不得要求玩家另行充值、繳納保證金或支付解凍費才能提現。
 
@@ -278,7 +278,7 @@ POST /developer/v1/access/verify → allowed + player.cid + game
 
 錢包登錄時的簽名只用於驗證身份。購買遊戲或道具時，請在 Cenaca 官方收銀臺核對遊戲、商品和金額，用安全密碼逐筆確認。款項從當前 CID 的可用餘額扣除。請在消費記錄中核對訂單狀態，避免重複付款。
 
-玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。
+遊戲支援提現時，如需提現，請務必在每筆遊戲內儲值確認後 24 小時內提出申請。逾期仍可提現，但如發生爭議，Cenaca 不保證能及時處理。 玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。 每筆儲值單獨計時，後續儲值不會重設原期限。逾期申請不免除創作者的付款義務，也不會延長自每筆付款確認起 72 小時的常規訂單申訴期。申訴期已過，可憑訂單編號聯絡客服。
 
 不得以等待結算、資金不足等理由拖延兌付，也不得要求玩家另行充值、繳納保證金或支付解凍費才能提現。
 
@@ -348,7 +348,7 @@ for (const receipt of orders) reconcile(purchasesById.get(receipt.id), receipt);
 
 ## 提現接入與逾期申訴
 
-玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。
+遊戲支援提現時，如需提現，請務必在每筆遊戲內儲值確認後 24 小時內提出申請。逾期仍可提現，但如發生爭議，Cenaca 不保證能及時處理。 玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。 每筆儲值單獨計時，後續儲值不會重設原期限。逾期申請不免除創作者的付款義務，也不會延長自每筆付款確認起 72 小時的常規訂單申訴期。申訴期已過，可憑訂單編號聯絡客服。
 
 不得以等待結算、資金不足等理由拖延兌付，也不得要求玩家另行充值、繳納保證金或支付解凍費才能提現。
 
@@ -454,7 +454,7 @@ const payment = one.records[0]; // zero or one result
 
 創作者須在接受投注或參賽前備足獎金。核實結果後，可按公示規則將獎金計入遊戲內餘額。對局結束時無需自動向玩家轉賬。普通訂單的 72 小時觀察期不影響提現時限。
 
-玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。
+遊戲支援提現時，如需提現，請務必在每筆遊戲內儲值確認後 24 小時內提出申請。逾期仍可提現，但如發生爭議，Cenaca 不保證能及時處理。 玩家可透過 Cenaca 官方收銀臺為遊戲內餘額儲值。遊戲如支援提領，創作者須在玩家提出提領申請後立即付款，並確保應付金額自首次申請起 24 小時內全額存入該玩家 CID 的 Cenaca 餘額。僅審核通過或發起鏈上交易不算到帳，不得以等待平臺結算為由延遲付款。 每筆儲值單獨計時，後續儲值不會重設原期限。逾期申請不免除創作者的付款義務，也不會延長自每筆付款確認起 72 小時的常規訂單申訴期。申訴期已過，可憑訂單編號聯絡客服。
 
 不得以等待結算、資金不足等理由拖延兌付，也不得要求玩家另行充值、繳納保證金或支付解凍費才能提現。
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);

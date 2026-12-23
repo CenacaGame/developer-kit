@@ -53,7 +53,7 @@ Siapkan dana hadiah yang cukup sebelum menerima taruhan atau pendaftaran. Setela
 
 Pembayaran pemain dengan uang sungguhan wajib melalui Cenaca Checkout resmi. Operator game (kreator) dilarang menagih secara pribadi, meminta transfer langsung ke dompet, memakai saluran pembayaran pihak ketiga, atau menghindari layanan resmi dengan cara lain.
 
-Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+Jika game mendukung penarikan dana dan Anda ingin menarik dana, Anda wajib mengajukan permintaan dalam 24 jam sejak setiap isi ulang saldo dalam game dikonfirmasi. Permintaan yang terlambat tetap diterima, tetapi Cenaca tidak dapat menjamin penanganan cepat atas sengketa yang timbul akibat keterlambatan tersebut. Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat. Setiap isi ulang memiliki tenggat tersendiri. Isi ulang berikutnya tidak mengubah tenggat sebelumnya. Keterlambatan pengajuan tidak membebaskan kreator dari kewajiban membayar dan tidak memperpanjang masa pengaduan untuk pesanan standar, yaitu 72 jam sejak pembayaran dikonfirmasi. Jika masa itu telah berakhir, hubungi tim dukungan dengan menyertakan ID pesanan.
 
 Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
 
@@ -278,7 +278,7 @@ Pembayaran pemain dengan uang sungguhan wajib melalui Cenaca Checkout resmi. Ope
 
 Tanda tangan masuk hanya memverifikasi identitas. Setiap kali membeli, periksa game, barang, dan jumlah di kasir resmi Cenaca lalu konfirmasi dengan kata sandi keamanan. Pembayaran diambil dari saldo tersedia CID saat ini.
 
-Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+Jika game mendukung penarikan dana dan Anda ingin menarik dana, Anda wajib mengajukan permintaan dalam 24 jam sejak setiap isi ulang saldo dalam game dikonfirmasi. Permintaan yang terlambat tetap diterima, tetapi Cenaca tidak dapat menjamin penanganan cepat atas sengketa yang timbul akibat keterlambatan tersebut. Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat. Setiap isi ulang memiliki tenggat tersendiri. Isi ulang berikutnya tidak mengubah tenggat sebelumnya. Keterlambatan pengajuan tidak membebaskan kreator dari kewajiban membayar dan tidak memperpanjang masa pengaduan untuk pesanan standar, yaitu 72 jam sejak pembayaran dikonfirmasi. Jika masa itu telah berakhir, hubungi tim dukungan dengan menyertakan ID pesanan.
 
 Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
 
@@ -348,7 +348,7 @@ Jika saldo positif setelah denda kurang dari biaya jaringan, semuanya didonasika
 
 ## Integrasi penarikan dan pengaduan keterlambatan
 
-Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+Jika game mendukung penarikan dana dan Anda ingin menarik dana, Anda wajib mengajukan permintaan dalam 24 jam sejak setiap isi ulang saldo dalam game dikonfirmasi. Permintaan yang terlambat tetap diterima, tetapi Cenaca tidak dapat menjamin penanganan cepat atas sengketa yang timbul akibat keterlambatan tersebut. Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat. Setiap isi ulang memiliki tenggat tersendiri. Isi ulang berikutnya tidak mengubah tenggat sebelumnya. Keterlambatan pengajuan tidak membebaskan kreator dari kewajiban membayar dan tidak memperpanjang masa pengaduan untuk pesanan standar, yaitu 72 jam sejak pembayaran dikonfirmasi. Jika masa itu telah berakhir, hubungi tim dukungan dengan menyertakan ID pesanan.
 
 Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
 
@@ -454,7 +454,7 @@ Pembayaran pemain dengan uang sungguhan wajib melalui Cenaca Checkout resmi. Ope
 
 Siapkan dana hadiah yang cukup sebelum menerima taruhan atau pendaftaran. Setelah hasil diverifikasi, hadiah dapat dikreditkan ke saldo dalam game sesuai aturan yang diumumkan. Transfer otomatis kepada pemain saat permainan berakhir tidak diwajibkan. Masa pemantauan 72 jam untuk pesanan standar tidak memperpanjang batas waktu penarikan.
 
-Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat.
+Jika game mendukung penarikan dana dan Anda ingin menarik dana, Anda wajib mengajukan permintaan dalam 24 jam sejak setiap isi ulang saldo dalam game dikonfirmasi. Permintaan yang terlambat tetap diterima, tetapi Cenaca tidak dapat menjamin penanganan cepat atas sengketa yang timbul akibat keterlambatan tersebut. Pemain dapat mengisi saldo dalam game melalui Cenaca Checkout resmi. Jika game mendukung penarikan, kreator wajib segera mengirim pembayaran ketika pemain meminta penarikan. Seluruh jumlah yang terutang harus masuk ke saldo Cenaca untuk CID pemain dalam 24 jam sejak permintaan awal. Persetujuan atau pengiriman transaksi saja tidak cukup. Penyelesaian dana platform tidak memperpanjang tenggat. Setiap isi ulang memiliki tenggat tersendiri. Isi ulang berikutnya tidak mengubah tenggat sebelumnya. Keterlambatan pengajuan tidak membebaskan kreator dari kewajiban membayar dan tidak memperpanjang masa pengaduan untuk pesanan standar, yaitu 72 jam sejak pembayaran dikonfirmasi. Jika masa itu telah berakhir, hubungi tim dukungan dengan menyertakan ID pesanan.
 
 Kreator dilarang menunda pembayaran dengan alasan menunggu penyelesaian transaksi, kekurangan dana atau alasan serupa. Jangan pernah mewajibkan isi ulang, uang jaminan atau biaya pembukaan blokir sebagai syarat penarikan.
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);

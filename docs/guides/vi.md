@@ -53,7 +53,7 @@ Hãy chuẩn bị đủ tiền thưởng trước khi nhận cược hay đăng 
 
 Mọi khoản thanh toán bằng tiền thật của người chơi phải qua Cenaca Checkout chính thức. Đơn vị vận hành trò chơi (nhà sáng tạo) không được thu tiền riêng, yêu cầu chuyển trực tiếp vào ví, dùng kênh thu tiền bên thứ ba hoặc dùng cách khác để né cổng thanh toán chính thức.
 
-Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+Nếu trò chơi hỗ trợ rút tiền và bạn muốn rút, bạn phải gửi yêu cầu trong vòng 24 giờ kể từ khi từng khoản nạp vào trò chơi được xác nhận. Cenaca vẫn tiếp nhận yêu cầu muộn nhưng không thể bảo đảm xử lý nhanh các tranh chấp phát sinh do yêu cầu muộn. Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này. Mỗi khoản nạp có thời hạn riêng. Nạp thêm tiền không làm thay đổi thời hạn của khoản nạp trước. Yêu cầu muộn không miễn nghĩa vụ chi trả của nhà sáng tạo và không kéo dài thời hạn khiếu nại 72 giờ của đơn hàng thông thường, tính từ lúc xác nhận thanh toán. Nếu đã hết hạn, hãy liên hệ bộ phận hỗ trợ và cung cấp mã đơn hàng.
 
 Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
 
@@ -278,7 +278,7 @@ Mọi khoản thanh toán bằng tiền thật của người chơi phải qua C
 
 Chữ ký đăng nhập ví chỉ xác minh danh tính. Với mỗi đơn, hãy kiểm tra trò chơi, vật phẩm và số tiền tại trang thanh toán chính thức của Cenaca rồi xác nhận bằng mật khẩu bảo mật. Tiền được trừ từ số dư khả dụng của CID hiện tại.
 
-Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+Nếu trò chơi hỗ trợ rút tiền và bạn muốn rút, bạn phải gửi yêu cầu trong vòng 24 giờ kể từ khi từng khoản nạp vào trò chơi được xác nhận. Cenaca vẫn tiếp nhận yêu cầu muộn nhưng không thể bảo đảm xử lý nhanh các tranh chấp phát sinh do yêu cầu muộn. Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này. Mỗi khoản nạp có thời hạn riêng. Nạp thêm tiền không làm thay đổi thời hạn của khoản nạp trước. Yêu cầu muộn không miễn nghĩa vụ chi trả của nhà sáng tạo và không kéo dài thời hạn khiếu nại 72 giờ của đơn hàng thông thường, tính từ lúc xác nhận thanh toán. Nếu đã hết hạn, hãy liên hệ bộ phận hỗ trợ và cung cấp mã đơn hàng.
 
 Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
 
@@ -348,7 +348,7 @@ Nếu số dư sau phạt lớn hơn 0 nhưng thấp hơn phí mạng, toàn b�
 
 ## Tích hợp rút tiền và khiếu nại quá hạn
 
-Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+Nếu trò chơi hỗ trợ rút tiền và bạn muốn rút, bạn phải gửi yêu cầu trong vòng 24 giờ kể từ khi từng khoản nạp vào trò chơi được xác nhận. Cenaca vẫn tiếp nhận yêu cầu muộn nhưng không thể bảo đảm xử lý nhanh các tranh chấp phát sinh do yêu cầu muộn. Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này. Mỗi khoản nạp có thời hạn riêng. Nạp thêm tiền không làm thay đổi thời hạn của khoản nạp trước. Yêu cầu muộn không miễn nghĩa vụ chi trả của nhà sáng tạo và không kéo dài thời hạn khiếu nại 72 giờ của đơn hàng thông thường, tính từ lúc xác nhận thanh toán. Nếu đã hết hạn, hãy liên hệ bộ phận hỗ trợ và cung cấp mã đơn hàng.
 
 Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
 
@@ -454,7 +454,7 @@ Mọi khoản thanh toán bằng tiền thật của người chơi phải qua C
 
 Hãy chuẩn bị đủ tiền thưởng trước khi nhận cược hay đăng ký tham gia. Sau khi xác minh kết quả, có thể cộng tiền thưởng vào số dư trong trò chơi theo luật đã công bố. Không bắt buộc tự động chuyển tiền cho người chơi ngay khi ván đấu kết thúc. Thời gian theo dõi 72 giờ của đơn hàng thông thường không làm thay đổi thời hạn rút tiền.
 
-Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này.
+Nếu trò chơi hỗ trợ rút tiền và bạn muốn rút, bạn phải gửi yêu cầu trong vòng 24 giờ kể từ khi từng khoản nạp vào trò chơi được xác nhận. Cenaca vẫn tiếp nhận yêu cầu muộn nhưng không thể bảo đảm xử lý nhanh các tranh chấp phát sinh do yêu cầu muộn. Người chơi có thể nạp số dư trong trò chơi qua Cenaca Checkout chính thức. Nếu trò chơi cho phép rút tiền, nhà sáng tạo phải chuyển tiền ngay khi người chơi yêu cầu. Toàn bộ số tiền phải được ghi có vào số dư Cenaca của CID người chơi trong vòng 24 giờ kể từ yêu cầu ban đầu. Chỉ phê duyệt hoặc phát giao dịch là chưa đủ. Việc chờ nền tảng quyết toán không gia hạn thời hạn này. Mỗi khoản nạp có thời hạn riêng. Nạp thêm tiền không làm thay đổi thời hạn của khoản nạp trước. Yêu cầu muộn không miễn nghĩa vụ chi trả của nhà sáng tạo và không kéo dài thời hạn khiếu nại 72 giờ của đơn hàng thông thường, tính từ lúc xác nhận thanh toán. Nếu đã hết hạn, hãy liên hệ bộ phận hỗ trợ và cung cấp mã đơn hàng.
 
 Nhà sáng tạo không được trì hoãn việc chi trả vì đang chờ quyết toán, thiếu tiền hoặc lý do tương tự. Không được yêu cầu người chơi nạp thêm tiền, đặt cọc hay trả phí mở khóa để rút tiền.
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);

@@ -53,7 +53,7 @@ Avant d’accepter des paris ou des inscriptions, réservez de quoi couvrir tous
 
 Les paiements en argent réel des joueurs passent obligatoirement par le service officiel Cenaca Checkout. L’exploitant du jeu (créateur) ne peut ni encaisser de paiements privés, ni demander de virement direct vers un portefeuille, ni passer par un prestataire tiers ou contourner autrement le service officiel.
 
-Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai.
+Si le jeu autorise les retraits et que vous souhaitez retirer des fonds, vous devez en faire la demande dans les 24 heures suivant la confirmation de chaque recharge en jeu. Les demandes tardives restent acceptées, mais Cenaca ne peut garantir un traitement rapide des litiges qui en découlent. Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai. Chaque recharge a sa propre échéance. Les recharges suivantes ne la repoussent pas. Une demande tardive ne dispense pas le créateur de payer et ne prolonge pas le délai habituel de 72 heures pour contester la commande, qui court dès la confirmation du paiement. Passé ce délai, contactez l’assistance en indiquant votre numéro de commande.
 
 Les créateurs ne doivent pas retarder un paiement dans l’attente d’un règlement ou par manque de fonds. Aucun versement supplémentaire, dépôt de garantie ou frais de déblocage ne peut être exigé pour un retrait.
 
@@ -278,7 +278,7 @@ Les paiements en argent réel des joueurs passent obligatoirement par le service
 
 La signature de connexion vérifie uniquement votre identité. À chaque achat, vérifiez le jeu, l’article et le montant à la caisse officielle de Cenaca et confirmez avec votre mot de passe de sécurité. Le solde disponible du CID actuel est débité.
 
-Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai.
+Si le jeu autorise les retraits et que vous souhaitez retirer des fonds, vous devez en faire la demande dans les 24 heures suivant la confirmation de chaque recharge en jeu. Les demandes tardives restent acceptées, mais Cenaca ne peut garantir un traitement rapide des litiges qui en découlent. Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai. Chaque recharge a sa propre échéance. Les recharges suivantes ne la repoussent pas. Une demande tardive ne dispense pas le créateur de payer et ne prolonge pas le délai habituel de 72 heures pour contester la commande, qui court dès la confirmation du paiement. Passé ce délai, contactez l’assistance en indiquant votre numéro de commande.
 
 Les créateurs ne doivent pas retarder un paiement dans l’attente d’un règlement ou par manque de fonds. Aucun versement supplémentaire, dépôt de garantie ou frais de déblocage ne peut être exigé pour un retrait.
 
@@ -348,7 +348,7 @@ Si le solde positif après pénalité est inférieur aux frais de réseau, il es
 
 ## Intégration des retraits et réclamations tardives
 
-Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai.
+Si le jeu autorise les retraits et que vous souhaitez retirer des fonds, vous devez en faire la demande dans les 24 heures suivant la confirmation de chaque recharge en jeu. Les demandes tardives restent acceptées, mais Cenaca ne peut garantir un traitement rapide des litiges qui en découlent. Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai. Chaque recharge a sa propre échéance. Les recharges suivantes ne la repoussent pas. Une demande tardive ne dispense pas le créateur de payer et ne prolonge pas le délai habituel de 72 heures pour contester la commande, qui court dès la confirmation du paiement. Passé ce délai, contactez l’assistance en indiquant votre numéro de commande.
 
 Les créateurs ne doivent pas retarder un paiement dans l’attente d’un règlement ou par manque de fonds. Aucun versement supplémentaire, dépôt de garantie ou frais de déblocage ne peut être exigé pour un retrait.
 
@@ -454,7 +454,7 @@ Les paiements en argent réel des joueurs passent obligatoirement par le service
 
 Avant d’accepter des paris ou des inscriptions, réservez de quoi couvrir tous les gains. Une fois les résultats vérifiés, les gains peuvent être crédités sur le solde de jeu selon les règles publiées. Aucun transfert automatique n’est exigé à la fin d’une partie. La période d’observation de 72 heures des commandes ordinaires ne retarde pas les retraits.
 
-Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai.
+Si le jeu autorise les retraits et que vous souhaitez retirer des fonds, vous devez en faire la demande dans les 24 heures suivant la confirmation de chaque recharge en jeu. Les demandes tardives restent acceptées, mais Cenaca ne peut garantir un traitement rapide des litiges qui en découlent. Les joueurs peuvent recharger leur solde en jeu via Cenaca Checkout. Si le jeu autorise les retraits, le créateur doit lancer le paiement dès la demande du joueur. La totalité de la somme due doit parvenir au solde Cenaca de son CID dans les 24 heures suivant la demande initiale. Une approbation ou la diffusion de la transaction ne suffit pas. Le règlement de la plateforme ne prolonge pas le délai. Chaque recharge a sa propre échéance. Les recharges suivantes ne la repoussent pas. Une demande tardive ne dispense pas le créateur de payer et ne prolonge pas le délai habituel de 72 heures pour contester la commande, qui court dès la confirmation du paiement. Passé ce délai, contactez l’assistance en indiquant votre numéro de commande.
 
 Les créateurs ne doivent pas retarder un paiement dans l’attente d’un règlement ou par manque de fonds. Aucun versement supplémentaire, dépôt de garantie ou frais de déblocage ne peut être exigé pour un retrait.
 
@@ -483,7 +483,9 @@ if (access.allowed !== true || access.game !== gameId || access.player?.cid !== 
     order.amount_micros !== entry.expectedMicros) throw Error("Entry verification failed");
 // Credit the in-game balance once. A match result does not trigger a transfer.
 // In the separate withdrawal handler, load the original player request from your ledger.
-// Start payment immediately. Keep the original 24-hour deadline and ID across retries.
+// Show the 24-hour player request window per confirmed top-up. Never reject a late request for lateness alone.
+// Start payment immediately. The separate payout deadline is 24 hours from the first request, even if late.
+// Keep the original request time and ID across retries.
 if (!withdrawal?.id || !withdrawal.requestedAt || withdrawal.cid !== entry.cid)
   throw Error("Verify the player withdrawal request");
 const destinations = await api.getPlayerAddresses(entry.cid);
